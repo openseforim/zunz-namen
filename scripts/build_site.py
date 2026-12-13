@@ -60,17 +60,23 @@ p.title-he.src{font-family:"Noto Serif",Georgia,serif!important;direction:ltr;te
 /* a list of names: a table (name as printed, English form, sources), not two columns of text */
 .prose .row.li{grid-template-columns:2.4rem minmax(7em,1.1fr) minmax(6em,1fr) 3.4fr;padding-top:3px;padding-bottom:3px}
 .row.li > p{font-size:.95rem;line-height:1.5}
+/* the row keeps the whole German entry and one English text (for the downloads and the search); on the screen
+   the German sources are hidden and the two English pieces are two cells of the table */
+.row.li > p.en{display:contents}
+.row.li .lde,.row.li .sep{display:none}
+.row.li .sf,.row.li .sr{font-size:.95rem;line-height:1.5}
 .row.li > p.nm{font-size:.95rem}
 .row.li.lihead > p{font:600 .72rem/1.4 system-ui,sans-serif!important;letter-spacing:.04em;text-transform:uppercase;color:var(--muted,#888);font-style:normal}
 .row.li.lihead{border-bottom:1px solid var(--rule,rgba(128,128,128,.35));margin-top:.8em}
 .row.li.jn > p.nm{border-left:2px solid var(--muted,#888);padding-left:.5em}
-.row.li.jn > p.sf,.row.li.jn > p.sr{border-left:0;padding-left:0}
+.row.li.jn > p.en{border-left:0;padding-left:0}
 @media (max-width:760px){
   .prose .row.li{display:block;padding:5px 2px}
   .row.li > a.ln,.row.li.lihead{display:none}
   .row.li > p{display:inline}
-  .row.li > p.sf:not(:empty)::before{content:" = "}
-  .row.li > p.sr::before{content:" · ";color:var(--muted,#888)}
+  .row.li > p.en{display:inline}
+  .row.li .sf:not(:empty)::before{content:" = "}
+  .row.li .sr::before{content:" · ";color:var(--muted,#888)}
 }
 table.srcs{border-collapse:collapse;width:100%;font-size:.95rem;margin:.4em 0 1.6em}
 table.srcs th,table.srcs td{text-align:left;vertical-align:top;padding:.3em .6em .3em 0;border-bottom:1px solid var(--rule,rgba(128,128,128,.3))}
@@ -199,9 +205,10 @@ def list_row(num, i, mark, h, x, after_list):
     cls = "row li" + (f" jn {mark.split()[1]}" if " " in mark else "")
     full = e(re.sub(r"[*⟦⟧]|\{page:p\d{3}\}", "", h).strip(), quote=True)
     row = (f'<div class="{cls}" id="u{i}" data-label="row {i}"><a class="ln" href="#u{i}">{i}</a>'
-           f'<p class="nm he src" lang="de" dir="ltr" title="{full}">{fmt_de(name)}</p>'
-           f'<p class="sf en">{"" if form == "=" else fmt_en("*" + form + "*")}</p>'
-           f'<p class="sr en">{fmt_en(rest)}</p></div>')
+           f'<p class="nm he src" lang="de" dir="ltr" title="{full}">{fmt_de(name)}'
+           f'<span class="lde">{fmt_de(h[m.end():])}</span></p>'
+           f'<p class="en"><span class="sf">{"" if form == "=" else fmt_en("*" + form + "*")}</span>'
+           f'<span class="sep">{(fmt_en(m.group(2).strip("*")) if form == "=" else "") + (": " if rest else "")}</span><span class="sr">{fmt_en(rest)}</span></p></div>')
     return row if after_list else LIST_HEAD + "\n" + row
 
 
