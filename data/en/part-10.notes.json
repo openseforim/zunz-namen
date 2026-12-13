@@ -1,0 +1,9 @@
+{
+ "1": {"he": "Marin, Sef. Schemot f. 51 a.", "note": "Zunz's list of corrections: 'S. 83. Z. 10. v. u. st. Marin l. Morin' (for Marin read Morin). The list gives p. 83, but Marin stands on p. 85, line 10 from the bottom; p. 83 has no Marin. Kept as printed."},
+ "2": {"he": "Vivant, Sef. Schemot s. v. חיים", "note": "The Hebrew catchword is small in the print (REVIEW.md, p0098 line 6): the first letter is read as ח (it could be ה). חיים 'life' agrees with Vivant; points not read."},
+ "3": {"he": "Ellenheid (אלונייט)", "note": "Small Hebrew type (REVIEW.md, p0098 line 21): the number of yods before the ט (one or two) is not sure; points not read. Transliteration from the consonants only."},
+ "4": {"he": "Filodora, Bartolocci t. 3. p. 894.", "note": "Zunz's list of corrections (p. 87, line 6): for Filodora read Filadora. Kept as printed."},
+ "5": {"he": "Pachad-Jizchak ב f. 38 c.", "note": "A single small Hebrew letter (the letter section of Paḥad Yitsḥak), read as ב (REVIEW.md, p0099 line 12); the scan agrees but the type is small."},
+ "6": {"he": "Näglin (Nachle, in Sef. Schemot f. 93 b.)", "note": "Zunz's list of corrections (p. 88, line 11): for Nachle read Nechle. Kept as printed."},
+ "7": {"he": "Selata, Sam. de Medina l. l. f. 190 b.", "note": "Zunz's list of corrections (p. 89, line 5): for Selata read Seleta. Kept as printed."}
+}

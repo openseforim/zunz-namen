@@ -17,7 +17,15 @@ Reader: <https://openseforim.org/zunz-namen/>
 | 6 | The Middle Ages: foreign names and the synagogue name | 42–52 | Translated |
 | 7 | Men's names, 1000–1492: Arabic, European, German | 53–61 | Translated |
 | 8 | Men's names, 1000–1492: German; women's Arabic names | 62–71 | Translated |
-| — | The women's names of the Middle Ages, the modern period, the answer to the Prussian order | 72–125 | In progress |
+| 9 | Women's names, 1000–1492: European and German | 72–82 | Translated |
+| 10 | Names of the modern period, 1492–1781 | 83–90 | Translated |
+| 11 | Biblical names in vernacular forms | 90–99 | Translated |
+| 12 | The answer to the Prussian order on first names | 99–112 | Translated |
+| 13 | German names and the closing argument | 112–125 | Translated |
+
+The whole book is translated (13-Dec-2026). Open: the book's list of corrections (image 138) is not applied (each
+correction is a ⚠ note at its place); the identifications of Zunz's sources and his references are not checked;
+the English of Parts 3 to 13 was made by one agent for each part and was not read a second time.
 
 ## Sources and method
 

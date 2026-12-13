@@ -11,7 +11,7 @@ SCAN_NAME = "the scan of the Harvard copy (archive.org)"
 LANGS = "German and English"          # for the title of the contents page
 SRC_NAME = "German"
 NOTES_HEAD = "Zunz's footnotes"
-REST = "Pp. 72–125 (the women's names of the Middle Ages, the names of the modern period, the answer to the Prussian order) and the list of corrections"
+REST = ""
 
 # Page files: data/pages/pNNN.jpg = image NNN of the archive.org scan (p011-p012 the foreword, pp. VII-VIII;
 # p013-p137 the text, printed pp. 1-125; p138 the corrections). Printed page = image - 12.
@@ -56,11 +56,21 @@ PARTS = {
     8: ("Men's names, 1000–1492: German; women's Arabic names",
         "The rest of the list of German men's names (Burlin to Yenichin, with the names in -man), the opening of the women's names, and the list of Arabic women's names",
         _pages(74, 83)),
-    9: ("Part 9", "", _pages(84, 94)),
-    10: ("Part 10", "", _pages(95, 102)),
-    11: ("Part 11", "", _pages(103, 110)),
-    12: ("Part 12", "", _pages(111, 124)),
-    13: ("Part 13", "", _pages(125, 137)),
+    9: ("Women's names, 1000–1492: European and German",
+        "The European and German women's names that Jews bore in the Middle Ages, each with its sources; then how the name customs changed from the expulsions to 1781",
+        _pages(84, 94)),
+    10: ("Names of the modern period, 1492–1781",
+        "The lists of the men's and women's names, taken from the languages of the lands, that Jews bore from 1492 to 1781, each with its sources",
+        _pages(95, 101) + ["p102-4"]),
+    11: ("Biblical names in vernacular forms",
+        "The Arabic, Romance, English, German and Slavic forms that Jews made from biblical Hebrew names: men's names (Alcan to Schmerlin), then women's names (Abigaja to Zerline), each with its sources",
+        ["p102+4"] + _pages(103, 110) + ["p111-11"]),
+    12: ("The answer to the Prussian order on first names",
+        "Jews have always borne the names of their lands: tables of the Hebrew, men's and women's names that Jews bore before the present generations, and the defence of the German-Jewish name forms as German forms of the Middle Ages",
+        ["p111+11"] + _pages(112, 123) + ["p124-2"]),
+    13: ("German names and the closing argument",
+        "Two lists of German men's and women's names that Christians bore, like the names of the Jews; then the closing argument: names belong to peoples and languages, not to a church, so there are no Christian names to forbid to the Jews",
+        ["p124+2"] + _pages(125, 137)),
 }
 
 ABOUT = """Leopold Zunz (1794–1886), the founder of the academic study of Judaism (<i>Wissenschaft des
@@ -102,7 +112,7 @@ WORK = {"schema": 1, "slug": SLUG, "order": 40, "kind": "translation",
         "title": "Leopold Zunz, *Namen der Juden*", "short_title": "*Namen der Juden*", "title_he": "",
         "author": "Leopold Zunz (1794–1886)",
         "source_lang": "German",
-        "status_label": "In progress · 8 parts (the foreword and pp. 1–71 of 125)",
+        "status_label": "Complete · 13 parts (the whole book, pp. 1–125)",
         "start": "part-01.html", "start_label": "Foreword",
         "summary": "A history of Jewish personal names from the Bible to 1837, written against a Prussian order "
                    "on first names, with an English translation.",
