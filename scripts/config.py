@@ -11,7 +11,7 @@ SCAN_NAME = "the scan of the Harvard copy (archive.org)"
 LANGS = "German and English"          # for the title of the contents page
 SRC_NAME = "German"
 NOTES_HEAD = "Zunz's footnotes"
-REST = "Pp. 21–125 (the Persian and Aramaic names of the Roman period, the names of the Middle Ages, the lists of names, the answer to the Prussian order) and the list of corrections"
+REST = "Pp. 72–125 (the women's names of the Middle Ages, the names of the modern period, the answer to the Prussian order) and the list of corrections"
 
 # Page files: data/pages/pNNN.jpg = image NNN of the archive.org scan (p011-p012 the foreword, pp. VII-VIII;
 # p013-p137 the text, printed pp. 1-125; p138 the corrections). Printed page = image - 12.
@@ -41,11 +41,21 @@ PARTS = {
     3: ("Greek and Roman names",
         "The list of the Greek and Latin names that Jews bore before and after the reign of Herod, each with its sources",
         ["p021+2"] + _pages(22, 32) + ["p033-1"]),
-    4: ("Part 4", "", ["p033+1"] + _pages(34, 46)),
-    5: ("Part 5", "", _pages(47, 53)),
-    6: ("Part 6", "", _pages(54, 64)),
-    7: ("Part 7", "", _pages(65, 73)),
-    8: ("Part 8", "", _pages(74, 83)),
+    4: ("Aramaic and new Hebrew names; women's names; double names",
+        "The Aramaic and new Hebrew formations of the Roman period, the biblical names in use, the women's names of the Talmudic age, an outline of the names of that time, and the double names and foreign names of Jews and proselytes",
+        ["p033+1"] + _pages(34, 46)),
+    5: ('Biblical, Aramaic and Arabic names to the year 1000',
+        'Why foreign names were never forbidden; Hebrew words that became names; biblical names that came into wider use in the early Middle Ages; the new Aramaic, Persian and Arabic names',
+        _pages(47, 53)),
+    6: ('The Middle Ages: foreign names and the synagogue name',
+        'The rest of the Arabic names and the European names to the year 1000; how families repeated names; the names of each region; the synagogue name beside the civil name, and the five ways in which the two were related',
+        _pages(54, 64)),
+    7: ("Men's names, 1000–1492: Arabic, European, German",
+        'The lists of the Arabic, Romance and other European names, and the first German names, that Jews bore between 1000 and 1492, each with its sources',
+        _pages(65, 73)),
+    8: ("Men's names, 1000–1492: German; women's Arabic names",
+        "The rest of the list of German men's names (Burlin to Yenichin, with the names in -man), the opening of the women's names, and the list of Arabic women's names",
+        _pages(74, 83)),
     9: ("Part 9", "", _pages(84, 94)),
     10: ("Part 10", "", _pages(95, 102)),
     11: ("Part 11", "", _pages(103, 110)),
@@ -92,7 +102,7 @@ WORK = {"schema": 1, "slug": SLUG, "order": 40, "kind": "translation",
         "title": "Leopold Zunz, *Namen der Juden*", "short_title": "*Namen der Juden*", "title_he": "",
         "author": "Leopold Zunz (1794–1886)",
         "source_lang": "German",
-        "status_label": "In progress · 3 parts (the foreword and pp. 1–21 of 125)",
+        "status_label": "In progress · 8 parts (the foreword and pp. 1–71 of 125)",
         "start": "part-01.html", "start_label": "Foreword",
         "summary": "A history of Jewish personal names from the Bible to 1837, written against a Prussian order "
                    "on first names, with an English translation.",

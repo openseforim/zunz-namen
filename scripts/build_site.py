@@ -36,8 +36,9 @@ HEB = re.compile(r"[֑-ׇא-ת][֑-ׇא-ת׳״'\" ־]*[֑-ׇא-ת׳״]|[א-ת]")
 GRK = re.compile(r"[Ͱ-Ͽἀ-῿]+(?: [Ͱ-Ͽἀ-῿]+)*")
 
 # a part whose English is not written yet is left out of the site
-PARTS = {k: v for k, v in C.PARTS.items() if (ROOT / "data" / "en" / f"part-{k:02d}.en.txt").exists()
-         or "--check" in sys.argv}
+# (and a part that has no title yet: its agent may still be writing)
+PARTS = {k: v for k, v in C.PARTS.items() if "--check" in sys.argv or (
+    (ROOT / "data" / "en" / f"part-{k:02d}.en.txt").exists() and not v[0].startswith("Part "))}
 PRINTED = {}  # page file -> printed page number (from the first line '@ N')
 
 sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
@@ -189,7 +190,7 @@ def spans_outside_tags(text):
 
 LIST_HEAD = ('<div class="row li lihead" aria-hidden="true"><span class="ln"></span><p class="nm">Name, as Zunz prints it</p>'
              '<p class="sf">English form</p><p class="sr">Sources and remarks</p></div>')
-HEADNAME = re.compile(r"^((?:\{page:p\d{3}\}\s*)?)(\*[^*]+\*|[^,(\[]+?)(?=[,.(\[]|\s*$)")
+HEADNAME = re.compile(r"^((?:\{page:p\d{3}\}\s*)?)(\*[^*]+\*(?=[\s,.;:(\[⟦]|$)|[^,(\[*]+?(?=[,.(\[]|\s*$))")
 
 
 def list_row(num, i, mark, h, x, after_list):

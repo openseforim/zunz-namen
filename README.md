@@ -12,7 +12,12 @@ Reader: <https://openseforim.org/zunz-namen/>
 | 1 | Foreword | VII–VIII | Translated |
 | 2 | The names of the Bible and of the Second Temple | 1–9 | Translated |
 | 3 | Greek and Roman names (the list) | 9–21 | Translated |
-| — | The Persian and Aramaic names of the Roman period, the Middle Ages, the lists of names, the answer to the Prussian order | 21–125 | In progress |
+| 4 | Aramaic and new Hebrew names; women's names; double names | 21–34 | Translated |
+| 5 | Biblical, Aramaic and Arabic names to the year 1000 | 35–41 | Translated |
+| 6 | The Middle Ages: foreign names and the synagogue name | 42–52 | Translated |
+| 7 | Men's names, 1000–1492: Arabic, European, German | 53–61 | Translated |
+| 8 | Men's names, 1000–1492: German; women's Arabic names | 62–71 | Translated |
+| — | The women's names of the Middle Ages, the modern period, the answer to the Prussian order | 72–125 | In progress |
 
 ## Sources and method
 

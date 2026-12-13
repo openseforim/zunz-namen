@@ -1,0 +1,30 @@
+{
+ "1": {
+  "he": "Julius, gegen 800, s. Fabricius delectus (argumentorum p. 572.",
+  "note": "The print (p. 43, image 55) has a damaged mark before 'argumentorum' that looks like an opening bracket; no bracket closes it. The title is Fabricius, Delectus argumentorum; the mark is probably a stray sort. Kept in the German as '('; left out of the English."
+ },
+ "2": {
+  "he": "Salpingus, ... (vgl. סלפיגוס d. i. σάλπιγξ Midrasch Thren. f. 54 a.)",
+  "note": "The Hebrew word is small and pointed in the print and its reading is in doubt (REVIEW.md, p0055 line 12): check whether there is a nun between yod and gimel (סלפינגוס for σάλπιγξ). Kept as the input has it; transliteration accordingly."
+ },
+ "3": {
+  "he": "Mashir, Mubchar, Mukhtar, Machbub, Meborach, Seadel",
+  "note": "Zunz calls these 'imitations of Arabic'; it is not clear whether they are Hebrew formations (Meborach = Hebrew Mevorakh; Mubchar = Hebrew muvḥar) or Arabic names. All six are kept in Zunz's form."
+ },
+ "4": {
+  "he": "Nabi (Sefer hajaschar §. 720.)",
+  "note": "Perhaps Hebrew Navi ('prophet') or a vernacular form; kept in Zunz's form."
+ },
+ "5": {
+  "he": "Pesach (Elieser ben Nathan Isserlein N. 63.)",
+  "note": "Zunz's list of corrections (p. 47, line 11, end): set a full stop there, i.e. 'Elieser ben Nathan. Isserlein N. 63.' — two sources, Eliezer ben Nathan and Israel Isserlein no. 63. Kept as printed."
+ },
+ "6": {
+  "he": "Man übersetzte Bär in Dob Benet in Baruch",
+  "note": "No comma after 'Dob' in the print (p. 49, image 61); the sense is 'Bär into Dob, Benet into Baruch'. Kept as printed."
+ },
+ "7": {
+  "he": "Elieser ben Nathan, Sefer hajaschar, Binjamins Reisen",
+  "note": "Zunz's list of corrections (p. 52, note, line 3): after 'hajaschar' add 'Sefer hakabbala' (Sefer ha-Kabbalah). Not applied."
+ }
+}
