@@ -4,8 +4,8 @@
   "note": "'ben Samuel' is not in the table of sources; it is not clear which work or author is meant. Kept as printed."
  },
  "2": {
-  "he": "Perigoes, Juchasin f. 128 a.",
-  "note": "Zunz's list of corrections (p. 59, line 6): for Perigoes read Perigors. Kept as printed."
+  "he": "Perigors, Juchasin f. 128 a.",
+  "note": "Corrected from Zunz's list of corrections (p. 126). The print has: Perigoes."
  },
  "3": {
   "he": "Salvado, vielleicht Binjamin p. 6. (לבארו Edd.)",
@@ -16,11 +16,11 @@
   "note": "Hebrew word read from the scan, uncertain: the first letter is narrow (vav rather than resh), the fourth is short (yod, perhaps a worn vav); a mark under the shin may be a point or a speck. Transliteration accordingly."
  },
  "5": {
-  "he": "Anschelm, Würfel S. 41. 42.",
-  "note": "Zunz's list of corrections (p. 61, line 10): for Anschelm read Anshelm. Kept as printed."
+  "he": "Anshelm, Würfel S. 41. 42.",
+  "note": "Corrected from Zunz's list of corrections (p. 126). The print has: Anschelm."
  },
  "6": {
-  "he": "Die au —man endigenden suche hinter Mann.",
-  "note": "Zunz's list of corrections (p. 61, note): for 'au' read 'auf'. Translated by the corrected reading ('auf —man endigenden' = 'ending in —man'). 'Mann' points to the entry Mann in a later list of German names."
+  "he": "Die auf —man endigenden suche hinter Mann.",
+  "note": "Corrected from Zunz's list of corrections (p. 126). The print has: au. 'Mann' points to the entry Mann in a later list of German names."
  }
 }

@@ -23,8 +23,8 @@ Reader: <https://openseforim.org/zunz-namen/>
 | 12 | The answer to the Prussian order on first names | 99–112 | Translated |
 | 13 | German names and the closing argument | 112–125 | Translated |
 
-The whole book is translated (13-Dec-2026). Open: the book's list of corrections (image 138) is not applied (each
-correction is a ⚠ note at its place); the identifications of Zunz's sources and his references are not checked;
+The whole book is translated (13-Dec-2026). The book's list of corrections (image 138, 34
+corrections) is applied; each place has a ⚠ note with the reading of the print. Open: the identifications of Zunz's sources and his references are not checked;
 the English of Parts 3 to 13 was made by one agent for each part and was not read a second time.
 
 ## Sources and method
@@ -35,8 +35,8 @@ the English of Parts 3 to 13 was made by one agent for each part and was not rea
 - **German:** OCR with Kraken (model PP-OCRv6 medium, Kaggle batch 8 of the Open Seforim scans), then every page
   read against the scan for the Hebrew and Greek words and for clear OCR faults. The translating agents read the
   scan again and write the page files in a reading form (`data/de/pNNN.txt`: one paragraph on one line; in the
-  lists, one name on one line). Spelling as printed. The book's own list of corrections (image 138) is not yet
-  applied.
+  lists, one name on one line). Spelling as printed. The book's own list of corrections (image 138) is
+  applied, with a note at each place.
 - **English:** by Claude (Anthropic), directed and reviewed by Ezra Brand (`data/en/`). Close and literal. Biblical,
   rabbinic, Greek and Latin names take their standard English form; vernacular names stay as Zunz prints them
   (the German column always shows his form). A list of names is a table: the name as printed, its English form,

@@ -4,27 +4,27 @@
   "note": "The reading of the second word is in doubt (REVIEW.md, p0034 line 20): only a sheva is seen under the second letter, read as ḥet; its left leg may be free at the top (he: אַהְוָה). Transliteration follows the text as written."
  },
  "2": {
-  "he": "Zippor, jerus. Gittin 5, 3.; biblisch ist Zippora.",
-  "note": "Zunz's list of corrections (p. 25, before line 3): insert a new entry 'Tamar, jerus. Megilla 3. 2.' before this line. Not applied; the text is as printed."
+  "he": "Tamar, jerus. Megilla 3. 2.",
+  "note": "Added from Zunz's list of corrections (p. 126)."
  },
  "3": {
-  "he": "Jünger aber sind die Namen Donag.(Kidduschin f. 70 a.)",
-  "note": "Zunz's list of corrections (p. 25, line 4): after Donag strike the full stop. Kept as printed in the German; the English has no stop."
+  "he": "Jünger aber sind die Namen Donag (Kidduschin f. 70 a.)",
+  "note": "Corrected from Zunz's list of corrections (p. 126). The print has: a full stop after Donag, which the list strikes."
  },
  "4": {
-  "he": "Pasi (Jebamot f. 56 b unten)",
-  "note": "Zunz's list of corrections (p. 25, line 2 from the bottom): for 56 read 65 (Yevamot fol. 65b). Kept as printed."
+  "he": "Pasi (Jebamot f. 65 b unten)",
+  "note": "Corrected from Zunz's list of corrections (p. 126). The print has: Jebamot f. 56 b."
  },
  "5": {
-  "he": "ferner Antigonus, Hyrkanus, Nonus, Petrus, Andreas,",
-  "note": "Zunz's list of corrections (p. 31, last line): for Nonus read Nanus. Kept as printed."
+  "he": "ferner Antigonus, Hyrkanus, Nanus, Petrus, Andreas,",
+  "note": "Corrected from Zunz's list of corrections (p. 126). The print has: Nonus."
  },
  "6": {
-  "he": "die Väter der talmudischen Autoritäten",
-  "note": "Zunz's list of corrections (p. 32, line 1): for 'der' read 'von' (the fathers of Talmudic authorities). Kept as printed."
+  "he": "die Väter von talmudischen Autoritäten",
+  "note": "Corrected from Zunz's list of corrections (p. 126). The print has: die Väter der talmudischen Autoritäten."
  },
  "7": {
-  "he": "Jerocham, Masaltob, Nechama, Menucha, Simcha u. a. m.",
-  "note": "Zunz's list of corrections (p. 30, end of the note): add 'Tamar'. Not applied."
+  "he": "Jerocham, Masaltob, Nechama, Menucha, Simcha u. a. m. Tamar.",
+  "note": "Added from Zunz's list of corrections (p. 126)."
  }
 }

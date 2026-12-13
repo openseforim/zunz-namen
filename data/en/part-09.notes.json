@@ -1,11 +1,11 @@
 {
  "1": {
-  "he": "Bunchen, Mahanil f. 28.",
-  "note": "Zunz's list of corrections (p. 72, line 6 from the bottom): for Mahanil read Maharil. Kept as printed; with the correction the reference is *Sefer Maharil* fol. 28."
+  "he": "Bunchen, Maharil f. 28.",
+  "note": "Corrected from Zunz's list of corrections (p. 126). The print has: Mahanil."
  },
  "2": {
-  "he": "Estella, cod. Vatican. 184.",
-  "note": "Zunz's list of corrections (p. 73, line 7 from the bottom): add 'Nissim N. 33.' (Nissim Gerondi no. 33). Not added; the entry is kept as printed."
+  "he": "Estella, cod. Vatican. 184. Nissim N. 33.",
+  "note": "Added from Zunz's list of corrections (p. 126)."
  },
  "3": {
   "he": "Myrrha, Josef hokohen f. 49 b.",
@@ -16,12 +16,12 @@
   "note": "The print has 'Isscrlein', a misprint for 'Isserlein' (as in the entry Selda with the same reference). Kept as printed in the German."
  },
  "5": {
-  "he": "Gelein, Isserlein N. 116.",
-  "note": "Zunz's list of corrections (p. 76, line 9): for 116 read 161. Kept as printed."
+  "he": "Gelein, Isserlein N. 161.",
+  "note": "Corrected from Zunz's list of corrections (p. 126). The print has: Isserlein N. 116."
  },
  "6": {
-  "he": "Jutta, Maharil f. 69., Jac. Levi N. 55.",
-  "note": "Zunz's list of corrections (p. 78, after line 1): add the entry 'Kela s. Gelein' (Kela, see Gelein) after Jutta. Not added."
+  "he": "Kela s. Gelein.",
+  "note": "Added from Zunz's list of corrections (p. 126)."
  },
  "7": {
   "he": "Samuel Duran",

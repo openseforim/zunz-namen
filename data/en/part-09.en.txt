@@ -26,7 +26,7 @@
 
 = || Jacob Levi (Maharil) no. 101.
 
-= || Mahanil⚠1 fol. 28.
+= || *Sefer Maharil*⚠1 fol. 28.
 
 = || Joseph Colon fol. 36b.
 
@@ -50,7 +50,7 @@
 
 = || Tam ibn Yahya no. 58, shortened *Sprintz* (Schudt part 4, continuation 2, p. 274, Moses Minz fol. 98), *Sprinzel* (*Beit Shmuel*), *Sfrinza* (Würfel p. 42), — properly *Speranza* (Samson Morpurgo, Responsa part 2, fol. 6a).
 
-= || MS Vatican 184.⚠2
+= || MS Vatican 184. Nissim Gerondi no. 33.⚠2
 
 = || Rivautella vol. 1 p. 21.
 
@@ -138,7 +138,7 @@
 
 = || Ulrich p. 25, year 1433.
 
-= || Israel Isserlein no. 116.⚠5
+= || Israel Isserlein no. 161.⚠5
 
 = || Moses Minz no. 50.
 
@@ -178,7 +178,9 @@
 
 = || Ulrich p. 423. 428.
 
-= || *Sefer Maharil* fol. 69, Jacob Levi (Maharil) no. 55.⚠6
+= || *Sefer Maharil* fol. 69, Jacob Levi (Maharil) no. 55.
+
+= || see *Gelein*.⚠6
 
 = || Moses Minz no. 52.
 
