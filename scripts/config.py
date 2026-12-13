@@ -11,7 +11,7 @@ SCAN_NAME = "the scan of the Harvard copy (archive.org)"
 LANGS = "German and English"          # for the title of the contents page
 SRC_NAME = "German"
 NOTES_HEAD = "Zunz's footnotes"
-REST = "Pp. 10–125 (the names of the Greek and Roman period and of the Middle Ages, the lists of names, the answer to the Prussian order) and the list of corrections"
+REST = "Pp. 21–125 (the Persian and Aramaic names of the Roman period, the names of the Middle Ages, the lists of names, the answer to the Prussian order) and the list of corrections"
 
 # Page files: data/pages/pNNN.jpg = image NNN of the archive.org scan (p011-p012 the foreword, pp. VII-VIII;
 # p013-p137 the text, printed pp. 1-125; p138 the corrections). Printed page = image - 12.
@@ -82,14 +82,14 @@ WORK = {"schema": 1, "slug": SLUG, "order": 40, "kind": "translation",
         "title": "Leopold Zunz, *Namen der Juden*", "short_title": "*Namen der Juden*", "title_he": "",
         "author": "Leopold Zunz (1794–1886)",
         "source_lang": "German",
-        "status_label": "In progress · 2 parts (the foreword and pp. 1–9 of 125)",
+        "status_label": "In progress · 3 parts (the foreword and pp. 1–21 of 125)",
         "start": "part-01.html", "start_label": "Foreword",
         "summary": "A history of Jewish personal names from the Bible to 1837, written against a Prussian order "
                    "on first names, with an English translation.",
         "base_edition": {"label": "Leipzig 1837; scan of the Harvard copy (archive.org)",
                          "scan_url": IA,
                          "scan_rights": {"name": "public domain"}},
-        "method": "German and English in aligned rows; German from OCR, with the Hebrew and Greek words and the "
+        "method": "German at the left and English at the right in aligned rows, the lists of names as tables; German from OCR, with the Hebrew and Greek words and the "
                   "layout read from the scan.",
         "cite": "Leopold Zunz, *Namen der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim",
         "url": f"https://openseforim.org/{SLUG}/", "repo": f"https://github.com/openseforim/{SLUG}",
