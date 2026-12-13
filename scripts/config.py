@@ -1,0 +1,93 @@
+"""Settings of the Namen der Juden reader, used by build_site.py and make_scans.py."""
+
+SLUG = "zunz-namen"
+SHORT = "Zunz, Namen der Juden"
+TITLE_HE = "Namen der Juden"          # the title in the language of the source (German here)
+TITLE_HTML = "Leopold Zunz, <i>Namen der Juden</i>"
+SUBTITLE = ("The Names of the Jews: a historical inquiry (1837) into Jewish personal names from the Bible to the "
+            "author's time, with an English translation")
+EDITION = "Leipzig 1837"
+SCAN_NAME = "the scan of the Harvard copy (archive.org)"
+LANGS = "German and English"          # for the title of the contents page
+SRC_NAME = "German"
+NOTES_HEAD = "Zunz's footnotes"
+REST = "Pp. 10–125 (the names of the Greek and Roman period and of the Middle Ages, the lists of names, the answer to the Prussian order) and the list of corrections"
+
+# Page files: data/pages/pNNN.jpg = image NNN of the archive.org scan (p011-p012 the foreword, pp. VII-VIII;
+# p013-p137 the text, printed pp. 1-125; p138 the corrections). Printed page = image - 12.
+PAGES_DIR = "data/pages"
+IA = "https://archive.org/details/namenderjudenein00zunz_0"
+
+
+def scan_url(stem):
+    """The page in the archive.org viewer (its leaves count from 0, as the image files do)."""
+    return f"{IA}/page/n{int(stem[1:4])}/mode/1up"
+
+
+def _pages(a, b):
+    return [f"p{i:03d}" for i in range(a, b + 1)]
+
+
+# number: (title, subtitle, page files). 'p021-2' = the page up to its 2nd paragraph break; 'p021+2' = from it.
+PARTS = {
+    1: ("Foreword",
+        "Why the inquiry was written: the errors that writers and officials have spread about the names of the "
+        "Jews, and the Prussian measure on first names",
+        _pages(11, 12)),
+    2: ("The names of the Bible and of the Second Temple",
+        "Names as a secret history; the Hebrew names of the Bible; the Aramaic, Persian and Greek names that "
+        "came in after the exile",
+        _pages(13, 20) + ["p021-2"]),
+}
+
+ABOUT = """Leopold Zunz (1794–1886), the founder of the academic study of Judaism (<i>Wissenschaft des
+Judentums</i>), published this book in 1837. A Prussian order of 1836 was to forbid Jews to give
+their children "Christian" first names. The Berlin community asked Zunz for an answer, and he gave it as history:
+a walk through the names that Jews have used from the Bible to his own day, with long lists of names and the
+sources for each. The lists show that Jews took Greek, Latin, Arabic, Romance and German names in every period,
+and that most "Christian" names are Hebrew, Greek or pagan. This reader gives the German text of the first print
+beside a close English translation."""
+
+BACKGROUND_BLURB = ""
+
+INDEX_BODY = """<h2>The German text</h2>
+<ul>
+<li><b>Base text:</b> the first print, <i>Namen der Juden. Eine geschichtliche Untersuchung</i> (Leipzig: L. Fort,
+1837; VIII + 125 pp.). Scan: the copy of the Harvard Judaica Division on
+<a href="https://archive.org/details/namenderjudenein00zunz_0">archive.org</a> (public domain). The revised
+text that Zunz printed in his <i>Gesammelte Schriften</i>, vol. 2 (1876), is not used here.</li>
+<li><b>How the text was made:</b> the pages were read by OCR (Kraken); then every page was read against the scan
+for the Hebrew and Greek words, which the OCR loses, and for the layout of the lists. Spelling is as printed in
+1837. The book's own list of corrections (its last page) is not yet applied.</li>
+<li><b>Rows:</b> one row for each printed paragraph; in the lists of names, one row for each name. A line at the
+left of a group of rows stands for a brace of the print, which joins forms of one name.</li>
+</ul>
+
+<h2>Method</h2>
+<ul>
+<li><b>English.</b> Close to the German, and literal. The names are given in the forms that Zunz prints
+(<i>Chanin</i>, <i>Jehuda</i>), because the forms are his evidence. Hebrew and Greek words stand in their own
+letters, with a transliteration or gloss in gray brackets where it helps. Zunz's references are kept as he gives
+them, with English words for the German abbreviations; they were not checked against the sources.</li>
+<li><b>Brackets.</b> <span class="ref">[Gray brackets]</span> are the translator's. Plain square brackets are
+Zunz's own.</li>
+<li><b>Uncertain renderings and readings</b> have the mark ⚠ and a note at the end of the page.</li>
+<li><b>Translator.</b> The translation is by Claude (Anthropic), directed and reviewed by Ezra Brand.</li>
+</ul>"""
+
+WORK = {"schema": 1, "slug": SLUG, "order": 40, "kind": "translation",
+        "title": "Leopold Zunz, *Namen der Juden*", "short_title": "*Namen der Juden*", "title_he": "",
+        "author": "Leopold Zunz (1794–1886)",
+        "source_lang": "German",
+        "status_label": "In progress · 2 parts (the foreword and pp. 1–9 of 125)",
+        "start": "part-01.html", "start_label": "Foreword",
+        "summary": "A history of Jewish personal names from the Bible to 1837, written against a Prussian order "
+                   "on first names, with an English translation.",
+        "base_edition": {"label": "Leipzig 1837; scan of the Harvard copy (archive.org)",
+                         "scan_url": IA,
+                         "scan_rights": {"name": "public domain"}},
+        "method": "German and English in aligned rows; German from OCR, with the Hebrew and Greek words and the "
+                  "layout read from the scan.",
+        "cite": "Leopold Zunz, *Namen der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim",
+        "url": f"https://openseforim.org/{SLUG}/", "repo": f"https://github.com/openseforim/{SLUG}",
+        "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}

@@ -1,0 +1,10 @@
+/* Namen der Juden: the source column is German (left to right, Latin type) with Hebrew and Greek words inside */
+.row > p.he.src{font-family:"Noto Serif",Georgia,serif!important;font-size:1rem;direction:ltr;text-align:left;line-height:1.65}
+.row.head > p.he.src{text-align:left}
+.row > p.he.src [lang="he"]{font-size:1.15em;unicode-bidi:isolate}
+.row > p.en [lang="he"]{font-size:1.12em;unicode-bidi:isolate}
+p.title-he.src{font-family:"Noto Serif",Georgia,serif!important;direction:ltr;text-align:left;font-style:italic}
+/* entries that a brace of the print joins: a line at the left of the group */
+.row.jn > p{border-left:2px solid var(--muted,#888);padding-left:.6em}
+.row.jn.j1 > p{border-top-left-radius:4px}
+.row.fnrow > p.he.src{font-size:.9rem}
