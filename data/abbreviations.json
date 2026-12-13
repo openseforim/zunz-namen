@@ -678,6 +678,19 @@
   "first": "p0023"
  },
  {
+  "zunz": "Rasiel",
+  "variants": [
+   "das Buch Rasiel"
+  ],
+  "en": "*Raziel*",
+  "full": "Sefer Raziel ha-Malakh (kabbalistic and magical anthology ascribed to the angel Raziel), first printed Amsterdam 1701; Zunz names it for its angel names",
+  "group": "rabbinic",
+  "basis": "certain",
+  "count": 1,
+  "first": "p0053",
+  "checked": "13-Dec-2026: en.wikipedia.org/wiki/Sefer_Raziel_HaMalakh; csmc.uni-hamburg.de catalogue (first printed Amsterdam 1701)"
+ },
+ {
   "zunz": "Rosch-haschana",
   "variants": [
    "Rosch-ha-schana"
@@ -890,11 +903,12 @@
  {
   "zunz": "Ebedjesu",
   "en": "Ebedjesu",
-  "full": "Abdisho bar Brikha (Ebedjesu) of Nisibis (d. 1318), Syriac catalogue of ecclesiastical writers; the page numbers probably refer to the Latin edition of Abraham Ecchellensis (Rome 1653) or to Assemani, Bibliotheca orientalis III/1 (Rome 1725)",
+  "full": "Abdisho bar Brikha (Ebedjesu) of Nisibis (d. 1318), Syriac catalogue of ecclesiastical writers; the page numbers probably refer to the Syriac-Latin edition of Abraham Ecchellensis (Catalogus librorum Chaldaeorum, Rome 1653) or to Assemani, Bibliotheca orientalis III/1 (Rome 1725)",
   "group": "ancient",
   "basis": "probable",
   "count": 2,
-  "first": "p0025"
+  "first": "p0025",
+  "checked": "13-Dec-2026: themorgan.org catalogue record (Rome: Iosephus Luna 1653, ed. Ecchellensis); which edition Zunz used not checked"
  },
  {
   "zunz": "Euseb. hist. eccl.",
@@ -919,6 +933,9 @@
  },
  {
   "zunz": "Gregor I.",
+  "variants": [
+   "Gregor I. opp."
+  ],
   "en": "Gregory I, *Ep.*",
   "full": "Pope Gregory the Great (c. 540-604), Letters (Registrum epistolarum), cited by book and letter; 'opp. t. 2' = vol. 2 of his collected works (Benedictine ed., Paris 1705)",
   "group": "ancient",
@@ -955,6 +972,10 @@
  },
  {
   "zunz": "Horaz",
+  "variants": [
+   "Horaz od.",
+   "Horaz Sat."
+  ],
   "en": "Horace",
   "full": "Horace (65-8 BCE): Odes (od.), Epistles (ep.), Satires (Sat.)",
   "group": "ancient",
@@ -1018,7 +1039,19 @@
   "first": "p0024"
  },
  {
+  "zunz": "Origenes",
+  "en": "Origen",
+  "full": "Origen (c. 185-c. 253), named among the sources of single names; for the name 'Huillus' Zunz cites him through Jerome, Apologia adversus Rufinum",
+  "group": "ancient",
+  "basis": "certain",
+  "count": 2,
+  "first": "p0023"
+ },
+ {
   "zunz": "Philo",
+  "variants": [
+   "Philo leg. ad Cajum"
+  ],
   "en": "Philo",
   "full": "Philo of Alexandria (c. 20 BCE-c. 50 CE); 'Philo leg. ad Cajum' = Legatio ad Gaium",
   "group": "ancient",
@@ -1028,6 +1061,9 @@
  },
  {
   "zunz": "Photius biblioth.",
+  "variants": [
+   "Photius"
+  ],
   "en": "Photius, *Bibl.*",
   "full": "Photius (c. 810-893), Bibliotheca (Myriobiblon), cited by codex (c.) or page",
   "group": "ancient",
@@ -1103,9 +1139,10 @@
   "en": "Moses ibn Ezra",
   "full": "Abu Harun = Moses ibn Ezra (c. 1055-after 1138), named as using the name Themim (in his Arabic poetics); no work stated",
   "group": "responsa",
-  "basis": "probable",
+  "basis": "certain",
   "count": 1,
-  "first": "p0054"
+  "first": "p0054",
+  "checked": "13-Dec-2026: Jewish Encyclopedia 1906, art. 'Ibn Ezra, Moses ben Jacob ha-Sallah (Abu Harun Musa)'; cf. Zunz p. 53 'Abuharun, Wolf t. 3. p. 3'"
  },
  {
   "zunz": "Addereth",
@@ -1158,7 +1195,8 @@
   "group": "responsa",
   "basis": "certain",
   "count": 28,
-  "first": "p0062"
+  "first": "p0062",
+  "checked": "13-Dec-2026: en.wikipedia.org/wiki/Isaac_ben_Sheshet; sothebys.com (Constantinople: Eliezer Soncino 1546-47)"
  },
  {
   "zunz": "Bet-Samuel",
@@ -1167,7 +1205,8 @@
   "group": "responsa",
   "basis": "certain",
   "count": 12,
-  "first": "p0085"
+  "first": "p0085",
+  "checked": "13-Dec-2026: en.wikipedia.org/wiki/Samuel_ben_Uri_Shraga_Phoebus (Dyhernfurth 1689)"
  },
  {
   "zunz": "Chajim Schabthai",
@@ -1272,6 +1311,15 @@
   "first": "p0064"
  },
  {
+  "zunz": "Elieser halevi bei Mordechai",
+  "en": "Eliezer ha-Levi in *Mordekhai*",
+  "full": "R. Eliezer ha-Levi as cited in the Mordekhai on Yevamot ch. 4; probably R. Eliezer b. Joel ha-Levi (Raavyah, c. 1140-c. 1225), whom the Mordekhai often cites. Not checked against the text",
+  "group": "responsa",
+  "basis": "probable",
+  "count": 1,
+  "first": "p0087"
+ },
+ {
   "zunz": "Hagahot Maimoniot",
   "variants": [
    "Hagah. Maimoniot"
@@ -1294,12 +1342,16 @@
  },
  {
   "zunz": "Isaac Stein zu Semag",
+  "variants": [
+   "Isaac Stein zu Samag"
+  ],
   "en": "Isaac Stein on *Semag*",
-  "full": "R. Isaac Stein (15th century, Regensburg), commentary on the Sefer Mitsvot Gadol (Constantinople 1520), cited by folio",
+  "full": "R. Isaac Stein (d. 1495, Regensburg), commentary and novellae on the Sefer Mitsvot Gadol, first printed as an appendix to the Semag, Venice 1547; cited by folio (f. 291 d)",
   "group": "responsa",
-  "basis": "probable",
+  "basis": "certain",
   "count": 1,
-  "first": "p0103"
+  "first": "p0103",
+  "checked": "13-Dec-2026: encyclopedia.com, art. 'Stein, Isaac' (Encyclopaedia Judaica)"
  },
  {
   "zunz": "Israel Bruna",
@@ -1317,7 +1369,8 @@
   "group": "responsa",
   "basis": "certain",
   "count": 40,
-  "first": "p0059"
+  "first": "p0059",
+  "checked": "13-Dec-2026: sothebys.com (Pesakim u-Ketavim, Venice: Bomberg 1519); Jewish Encyclopedia 1906, art. 'Isserlein'"
  },
  {
   "zunz": "Jac. Levi",
@@ -1326,23 +1379,26 @@
    "Jac. Lev."
   ],
   "en": "Jacob Levi (Maharil)",
-  "full": "R. Jacob b. Moses Moellin ha-Levi (Maharil, c. 1365-1427, Mainz), Responsa (She'elot u-Teshuvot Maharil, Venice 1549); cited by number. Zunz lists 'Jacob Levi' among the responsa and 'Maharil' (the book of customs) apart",
+  "full": "R. Jacob b. Moses Moellin ha-Levi (Maharil, c. 1365-1427, Mainz and Worms), Responsa, collected by his pupil Eleazar b. Jacob (first printed Venice 1549); cited by number. Zunz lists 'Jacob Levi' among the authors of responsa and 'Maharil' (the book of customs) apart",
   "group": "responsa",
-  "basis": "probable",
+  "basis": "certain",
   "count": 20,
-  "first": "p0068"
+  "first": "p0068",
+  "checked": "13-Dec-2026: en.wikipedia.org/wiki/Yaakov_ben_Moshe_Levi_Moelin"
  },
  {
   "zunz": "Jac. Weil",
   "variants": [
-   "J. Weil"
+   "J. Weil",
+   "Jac. Weil Dinim"
   ],
   "en": "Jacob Weil",
-  "full": "R. Jacob Weil (d. c. 1456, Germany), Responsa (She'elot u-Teshuvot Mahari Weil, Venice 1523), with his Dinim ve-Halakhot ('Dinim §.'); cited by number of the responsum",
+  "full": "R. Jacob Weil (d. before 1456, Germany), Responsa (She'elot u-Teshuvot Mahari Weil; first printed Venice 1549 according to the Jewish Encyclopedia and Wikipedia, Venice 1523 according to the Encyclopaedia Judaica), with his Dinim ve-Halakhot ('Dinim §.'); cited by number of the responsum",
   "group": "responsa",
   "basis": "certain",
   "count": 43,
-  "first": "p0067"
+  "first": "p0067",
+  "checked": "13-Dec-2026: en.wikipedia.org/wiki/Jacob_Weil; encyclopedia.com, art. 'Weil, Jacob ben Judah'"
  },
  {
   "zunz": "Jam schel Schelomo",
@@ -1356,11 +1412,12 @@
  {
   "zunz": "Jerucham",
   "en": "Jeroham",
-  "full": "R. Jeroham b. Meshullam (14th century, Provence and Toledo), Toledot Adam ve-Havah (Constantinople 1516), cited by folio",
+  "full": "R. Jeroham b. Meshullam (c. 1290-1350, Provence and Toledo), Toledot Adam ve-Ḥavvah, first printed with his Sefer Meisharim, Constantinople 1516; cited by folio",
   "group": "responsa",
-  "basis": "probable",
+  "basis": "certain",
   "count": 1,
-  "first": "p0087"
+  "first": "p0087",
+  "checked": "13-Dec-2026: sothebys.com and kestenbaum.net catalogue entries for the Constantinople 1516 first edition"
  },
  {
   "zunz": "Jomtob Zahalon",
@@ -1383,11 +1440,12 @@
  {
   "zunz": "Juda Minz",
   "en": "Judah Minz",
-  "full": "R. Judah Minz (c. 1408-1508, Padua), Responsa (Venice 1553), cited by number or folio; with his Seder Gittin va-Halitsah ('Juda Minz in Seder Get')",
+  "full": "R. Judah Minz (c. 1405/1408-1506/1508, Padua), Responsa (16 responsa, Venice 1553, ed. Meir Katzenellenbogen), cited by number or folio. 'Juda Minz in Seder Get' = the Seder Gittin va-Ḥalitsah of his son Abraham Minz, printed in the same volume (see Seder Get)",
   "group": "responsa",
   "basis": "certain",
   "count": 15,
-  "first": "p0065"
+  "first": "p0065",
+  "checked": "13-Dec-2026: en.wikipedia.org/wiki/Judah_Minz"
  },
  {
   "zunz": "Kolon",
@@ -1400,7 +1458,8 @@
   "group": "responsa",
   "basis": "certain",
   "count": 25,
-  "first": "p0058"
+  "first": "p0058",
+  "checked": "13-Dec-2026: en.wikipedia.org/wiki/Joseph_Colon_Trabotto; sothebys.com (Venice: Bomberg 1519); winners-auctions.com (Cremona 1557)"
  },
  {
   "zunz": "Lebusch zu Eben ha-eser",
@@ -1426,11 +1485,12 @@
    "Mahanil (misprint)"
   ],
   "en": "*Sefer Maharil*",
-  "full": "Sefer Maharil (Minhagei Maharil), the customs of R. Jacob Moellin compiled by his pupil Zalman of St. Goar; Zunz cites an edition by folio and names 'ed. Sabionetta' (Sabbioneta 1556)",
+  "full": "Sefer Maharil (Minhagei Maharil), the customs of R. Jacob Moellin compiled by his pupil Zalman of St. Goar, first printed Sabbioneta 1556; Zunz cites by folio and names 'ed. Sabionetta'",
   "group": "responsa",
-  "basis": "probable",
+  "basis": "certain",
   "count": 22,
-  "first": "p0064"
+  "first": "p0064",
+  "checked": "13-Dec-2026: en.wikipedia.org/wiki/Yaakov_ben_Moshe_Levi_Moelin"
  },
  {
   "zunz": "Mate-Mosche",
@@ -1448,7 +1508,8 @@
   "group": "responsa",
   "basis": "certain",
   "count": 10,
-  "first": "p0065"
+  "first": "p0065",
+  "checked": "13-Dec-2026: en.wikipedia.org/wiki/Judah_Minz (90 responsa of Meir of Padua in the Venice 1553 volume)"
  },
  {
   "zunz": "Meir Rothenburg",
@@ -1465,11 +1526,12 @@
  {
   "zunz": "Menachem Merseburg nimukim",
   "en": "Menahem of Merseburg, *Nimmukim*",
-  "full": "R. Menahem of Merseburg (14th century), Nimmukim (legal decisions), printed with the responsa of Jacob Weil (Venice 1523), cited by folio",
+  "full": "R. Menahem of Merseburg (14th or early 15th century; sources differ), Nimmukim (halakhic notes), appended to the printed responsa of Jacob Weil; cited by folio",
   "group": "responsa",
-  "basis": "probable",
+  "basis": "certain",
   "count": 1,
-  "first": "p0091"
+  "first": "p0091",
+  "checked": "13-Dec-2026: Jewish Encyclopedia 1906, art. 'Menahem of Merseburg'; encyclopedia.com, art. 'Weil, Jacob ben Judah'"
  },
  {
   "zunz": "Mordechai",
@@ -1508,7 +1570,8 @@
   "group": "responsa",
   "basis": "certain",
   "count": 23,
-  "first": "p0068"
+  "first": "p0068",
+  "checked": "13-Dec-2026: kestenbaum.net (first edition, Cracow: Isaac Prostitz 1617)"
  },
  {
   "zunz": "Moses Alaschkar",
@@ -1547,16 +1610,18 @@
   "group": "responsa",
   "basis": "certain",
   "count": 12,
-  "first": "p0085"
+  "first": "p0085",
+  "checked": "13-Dec-2026: wellcomecollection.org (Amsterdam 1667); STCN (colophon 7 Feb. 1668)"
  },
  {
   "zunz": "Nissim",
   "en": "Nissim Gerondi",
-  "full": "R. Nissim b. Reuben Gerondi (Ran, d. c. 1376, Barcelona), Responsa (Rome c. 1545); cited by number",
+  "full": "R. Nissim b. Reuben Gerondi (Ran, d. c. 1376, Barcelona), Responsa (Rome 1545-46); cited by number",
   "group": "responsa",
   "basis": "certain",
   "count": 5,
-  "first": "p0067"
+  "first": "p0067",
+  "checked": "13-Dec-2026: footprints.ctl.columbia.edu, She'elot u-teshuvot (Nissim Gerondi), Rome 1545-1546"
  },
  {
   "zunz": "Nizzachon",
@@ -1574,7 +1639,8 @@
   "group": "responsa",
   "basis": "certain",
   "count": 12,
-  "first": "p0094"
+  "first": "p0094",
+  "checked": "13-Dec-2026: en.wikipedia.org/wiki/Isaac_Lampronti (vol. 1 1750)"
  },
  {
   "zunz": "R. Jechiel disputat.",
@@ -1613,7 +1679,8 @@
   "group": "responsa",
   "basis": "certain",
   "count": 17,
-  "first": "p0058"
+  "first": "p0058",
+  "checked": "13-Dec-2026: en.wikipedia.org/wiki/Solomon_ben_Simon_Duran (Leghorn 1742)"
  },
  {
   "zunz": "Salomo Luria",
@@ -1627,7 +1694,8 @@
  {
   "zunz": "Sam. de Medina",
   "variants": [
-   "Samuel de Medina"
+   "Samuel de Medina",
+   "Samuel de Medina Rechtsgutachten"
   ],
   "en": "Samuel de Medina",
   "full": "R. Samuel de Medina (Maharashdam, 1506-1589, Salonika), Responsa (Salonika 1594-98), cited on the part Even ha-Ezer by number and folio",
@@ -1660,11 +1728,12 @@
  {
   "zunz": "Seder Get",
   "en": "*Seder Get*",
-  "full": "Judah Minz, Seder Gittin va-Halitsah (rules for bills of divorce, with lists of names), printed with his responsa (Venice 1553); cited by §",
+  "full": "Seder Gittin va-Ḥalitsah (rules for bills of divorce and ḥalitsah, with lists of names) by Abraham Minz, son of Judah Minz, completed by Meir Katzenellenbogen and printed with the responsa of Judah Minz and of Meir of Padua (Venice 1553); Zunz ascribes it to Judah Minz ('Juda Minz in Seder Get'); cited by §",
   "group": "responsa",
-  "basis": "probable",
+  "basis": "certain",
   "count": 7,
-  "first": "p0075"
+  "first": "p0075",
+  "checked": "13-Dec-2026: en.wikipedia.org/wiki/Judah_Minz (contents of the Venice 1553 volume)"
  },
  {
   "zunz": "Sef. Schemot",
@@ -1686,7 +1755,8 @@
   "group": "responsa",
   "basis": "certain",
   "count": 16,
-  "first": "p0059"
+  "first": "p0059",
+  "checked": "13-Dec-2026: Jewish Encyclopedia 1906, art. 'Jacob ben Meir Tam'; auction listings (Vienna 1811, first printed edition)"
  },
  {
   "zunz": "Semag",
@@ -1716,7 +1786,8 @@
   "group": "responsa",
   "basis": "certain",
   "count": 19,
-  "first": "p0058"
+  "first": "p0058",
+  "checked": "13-Dec-2026: en.wikipedia.org/wiki/Simeon_ben_Zemah_Duran (Amsterdam 1738-39, title ed. 1741)"
  },
  {
   "zunz": "Simson Marpurgo",
@@ -1734,7 +1805,8 @@
   "group": "responsa",
   "basis": "certain",
   "count": 4,
-  "first": "p0085"
+  "first": "p0085",
+  "checked": "13-Dec-2026: Jewish Encyclopedia 1906, art. 'Tam, Jacob b. David ibn Yaḥya' (Tummat Yesharim, Venice 1622)"
  },
  {
   "zunz": "Terumat-ha-deschen",
@@ -1743,7 +1815,8 @@
   "group": "responsa",
   "basis": "certain",
   "count": 2,
-  "first": "p0075"
+  "first": "p0075",
+  "checked": "13-Dec-2026: kedem-auctions.com (first edition, Venice: Bomberg 1519)"
  },
  {
   "zunz": "Tosafot",
@@ -1757,11 +1830,12 @@
  {
   "zunz": "גנת ורדים",
   "en": "*Ginnat Veradim*",
-  "full": "Ginnat Veradim, responsa of R. Abraham b. Mordecai ha-Levi (Cairo, d. 1712), Constantinople 1716-17; cited by part and folio",
+  "full": "Ginnat Veradim, responsa of R. Abraham b. Mordecai ha-Levi (c. 1650-1712, Cairo), published by his son-in-law Ḥayyim b. Moses Tawil, Constantinople 1716-17 (Jewish Encyclopedia: 1716-18); cited by part and folio",
   "group": "responsa",
-  "basis": "probable",
+  "basis": "certain",
   "count": 1,
-  "first": "p0111"
+  "first": "p0111",
+  "checked": "13-Dec-2026: encyclopedia.com and Jewish Encyclopedia 1906, art. 'Abraham ben Mordecai ha-Levi'"
  },
  {
   "zunz": "מלות הגיון ed. Seb. Münster",
@@ -1791,7 +1865,8 @@
   "group": "chronicles",
   "basis": "certain",
   "count": 13,
-  "first": "p0058"
+  "first": "p0058",
+  "checked": "13-Dec-2026: abaa.org listing of the Leiden 1633 Hebrew-Latin edition (L'Empereur); which edition Zunz used not checked"
  },
  {
   "zunz": "Dod Mordechai",
@@ -1803,7 +1878,8 @@
   "group": "chronicles",
   "basis": "certain",
   "count": 14,
-  "first": "p0050"
+  "first": "p0050",
+  "checked": "13-Dec-2026: Jewish Encyclopedia 1906, art. 'Mordecai ben Nissan'; kestenbaum.net (Hamburg 1714, ed. Wolf)"
  },
  {
   "zunz": "Jesod olam",
@@ -1820,20 +1896,22 @@
    "Josef hakohen Dibre hajamim"
   ],
   "en": "Joseph ha-Kohen",
-  "full": "Joseph ha-Kohen (1496-1578), Divrei ha-Yamim le-Malkhei Tsarfat u-Malkhei Beit Ottoman (Sabbioneta 1554), cited by folio",
+  "full": "Joseph ha-Kohen (1496-1575 or 1578), Divrei ha-Yamim le-Malkhei Tsarfat u-Malkhei Beit Ottoman (Sabbioneta 1554), cited by folio",
   "group": "chronicles",
   "basis": "certain",
   "count": 9,
-  "first": "p0061"
+  "first": "p0061",
+  "checked": "13-Dec-2026: encyclopedia.com, art. 'Joseph ha-Kohen'; kestenbaum.net (Sabbioneta 1553/54)"
  },
  {
   "zunz": "Juchasin",
   "en": "*Yuḥasin*",
-  "full": "Abraham Zacuto (c. 1452-c. 1515), Sefer Yuḥasin (chronicle of rabbinic scholars and world history), cited by folio; the edition is not stated (probably Cracow 1580-81 or Amsterdam 1717)",
+  "full": "Abraham Zacuto (c. 1452-c. 1515), Sefer Yuḥasin (chronicle of rabbinic scholars and world history), cited by folio; first printed Constantinople 1566 (ed. Samuel Shalom); the edition Zunz used is not stated (perhaps Cracow 1580-81 or Amsterdam 1717)",
   "group": "chronicles",
   "basis": "certain",
   "count": 23,
-  "first": "p0037"
+  "first": "p0037",
+  "checked": "13-Dec-2026: Jewish Encyclopedia 1906, art. 'Zacuto'; virtualjudaica.com (Cracow 1580-81, Amsterdam 1717)"
  },
  {
   "zunz": "Kore ha-Dorot",
@@ -1842,16 +1920,18 @@
   "group": "chronicles",
   "basis": "certain",
   "count": 4,
-  "first": "p0094"
+  "first": "p0094",
+  "checked": "13-Dec-2026: Jewish Encyclopedia 1906, art. 'Conforte' (Venice 1746, ed. David Ashkenazi)"
  },
  {
   "zunz": "Nathan Cohen",
   "en": "Nathan ha-Bavli",
-  "full": "Nathan ha-Kohen ha-Bavli (10th century), account of the Babylonian exilarchate and academies (printed with Yuḥasin)",
+  "full": "Nathan ha-Kohen ha-Bavli (Nathan b. Isaac, 10th century), account of the Babylonian exilarchate and academies; the printing Zunz used is not stated",
   "group": "chronicles",
   "basis": "probable",
   "count": 1,
-  "first": "p0053"
+  "first": "p0053",
+  "checked": "13-Dec-2026: en.wikipedia.org/wiki/Nathan_ben_Isaac_HaBabli (author and content; printing not checked)"
  },
  {
   "zunz": "Schalschelet",
@@ -1860,7 +1940,8 @@
   "group": "chronicles",
   "basis": "certain",
   "count": 3,
-  "first": "p0051"
+  "first": "p0051",
+  "checked": "13-Dec-2026: digi.vatlib.it record (Venice: Zuan di Gara 1587)"
  },
  {
   "zunz": "Schebet Jehuda",
@@ -1887,7 +1968,8 @@
   "group": "chronicles",
   "basis": "certain",
   "count": 11,
-  "first": "p0019"
+  "first": "p0019",
+  "checked": "13-Dec-2026: en.wikipedia.org/wiki/Seder_HaDoroth (Karlsruhe 1769)"
  },
  {
   "zunz": "Seder olam sutta",
@@ -1908,7 +1990,8 @@
   "group": "chronicles",
   "basis": "certain",
   "count": 10,
-  "first": "p0058"
+  "first": "p0058",
+  "checked": "13-Dec-2026: kestenbaum.net (Constantinople: Yaabetz 1578); the Amsterdam 1729 edition not checked"
  },
  {
   "zunz": "Zemach David",
@@ -1930,6 +2013,9 @@
  },
  {
   "zunz": "Amatus Centuria",
+  "variants": [
+   "Amatus Centuria quinta"
+  ],
   "en": "Amatus Lusitanus",
   "full": "Amatus Lusitanus (1511-1568), Curationum medicinalium centuriae; Centuria quinta (first ed. Venice 1557), cited by case number",
   "group": "scholars",
@@ -1939,6 +2025,9 @@
  },
  {
   "zunz": "Assemani",
+  "variants": [
+   "Assemani ad cod. Vatic."
+  ],
   "en": "Assemani",
   "full": "Stefano Evodio and Giuseppe Simone Assemani, Bibliothecae Apostolicae Vaticanae codicum manuscriptorum catalogus, part 1 vol. 1 (Hebrew manuscripts), Rome 1756",
   "group": "scholars",
@@ -1971,10 +2060,14 @@
   "group": "scholars",
   "basis": "certain",
   "count": 7,
-  "first": "p0053"
+  "first": "p0053",
+  "checked": "13-Dec-2026: en.wikipedia.org/wiki/Giulio_Bartolocci; Jewish Encyclopedia 1906, art. 'Bartolocci'"
  },
  {
   "zunz": "Basnage hist. des Juifs",
+  "variants": [
+   "Basnage"
+  ],
   "en": "Basnage",
   "full": "Jacques Basnage (1653-1723), Histoire des Juifs depuis Jésus-Christ jusqu'à présent, new ed. The Hague 1716, 15 vols; cited by volume and page",
   "group": "scholars",
@@ -2012,11 +2105,12 @@
  {
   "zunz": "Blogg Binjan Schelomo",
   "en": "Blogg",
-  "full": "Salomon Ephraim Blogg (1780-1858), Binjan Schelomo (on the Jewish community of Hanover), Hanover 1832",
+  "full": "Salomon Ephraim Blogg (c. 1780-1858, teacher and Hebrew printer in Hanover), Binjan Schelomo (Aedificium Salomonis), Hanover 1832 (one of several editions; Encyclopaedia Judaica describes it as dealing with the history of Hebrew and of the Talmud); cited by page (S. 134), not compared",
   "group": "scholars",
   "basis": "probable",
   "count": 1,
-  "first": "p0059"
+  "first": "p0059",
+  "checked": "13-Dec-2026: encyclopedia.com, art. 'Blogg (also Bloch), Solomon ben Ephraim'"
  },
  {
   "zunz": "Canzler",
@@ -2040,11 +2134,12 @@
  {
   "zunz": "catalog. codd. Uffenbach.",
   "en": "Uffenbach catalogue",
-  "full": "Bibliotheca Uffenbachiana mstorum (catalogue of the manuscripts of Zacharias Conrad von Uffenbach), Halle 1720",
+  "full": "Bibliotheca Uffenbachiana mstorum, seu catalogus et recensio msstorum codicum qui in Bibliotheca Zachariae Conradi ab Uffenbach ... adservantur, Halle 1720 (the Hebrew part, cols. 1-416, by Johann Heinrich Mai)",
   "group": "scholars",
-  "basis": "probable",
+  "basis": "certain",
   "count": 1,
-  "first": "p0076"
+  "first": "p0076",
+  "checked": "13-Dec-2026: mbh.huma-num.fr 'Bibliotheca Uffenbachiana'; csmc.uni-hamburg.de, Manuscript Cultures 4 (Stork)"
  },
  {
   "zunz": "constit. Marchicar.",
@@ -2085,11 +2180,12 @@
  {
   "zunz": "de Rossi Annal.",
   "en": "de Rossi, *Annales*",
-  "full": "Giovanni Bernardo de Rossi (1742-1831), Annales hebraeo-typographici (sec. XV, Parma 1795; ab anno 1501 ad 1540, Parma 1799); which volume is meant is not marked",
+  "full": "G. B. de Rossi (1742-1831), Annales hebraeo-typographici sec. XV (Parma 1795, 184 pp.); the pages Zunz cites (p. 36, 96, 99, 107) exceed the 64 pages of the companion volume ab anno 1501 ad 1540 (Parma 1799), so the 15th-century volume is meant",
   "group": "scholars",
-  "basis": "probable",
+  "basis": "certain",
   "count": 2,
-  "first": "p0068"
+  "first": "p0068",
+  "checked": "13-Dec-2026: maremagnum.com listing of the 1969 reprint (xxiv, 184, iv, 64, 4 pp.); deutsche-digitale-bibliothek.de (1501-1540 vol., Parma 1799, 64 pp.)"
  },
  {
   "zunz": "de Rossi catal. codd.",
@@ -2098,16 +2194,18 @@
   "group": "scholars",
   "basis": "certain",
   "count": 1,
-  "first": "p0095"
+  "first": "p0095",
+  "checked": "13-Dec-2026: sammlungen.ub.uni-frankfurt.de; Cambridge Library Collection reissue (Parma 1803, 3 vols)"
  },
  {
   "zunz": "de Rossi de ignotis editionib.",
   "en": "de Rossi, *De ignotis editionibus*",
-  "full": "G. B. de Rossi, De ignotis nonnullis antiquissimis hebr. textus editionibus, Erlangen 1782",
+  "full": "G. B. de Rossi, De ignotis nonnullis antiquissimis hebr. textus editionibus, Erlangen: J. J. Palm 1782",
   "group": "scholars",
-  "basis": "probable",
+  "basis": "certain",
   "count": 1,
-  "first": "p0098"
+  "first": "p0098",
+  "checked": "13-Dec-2026: onlinebooks.library.upenn.edu, author page De Rossi"
  },
  {
   "zunz": "Delitzsch jüdische Poesie",
@@ -2125,10 +2223,15 @@
   "group": "scholars",
   "basis": "certain",
   "count": 11,
-  "first": "p0065"
+  "first": "p0065",
+  "checked": "13-Dec-2026: Jewish Encyclopedia 1906, art. 'Depping'; library record (Paris: Treuttel et Würtz 1834)"
  },
  {
   "zunz": "Dufresne gloss.",
+  "variants": [
+   "Dufresne gloss. suppl.",
+   "Dufresne glossar."
+  ],
   "en": "Du Cange",
   "full": "Charles du Fresne, sieur du Cange, Glossarium ad scriptores mediae et infimae latinitatis, with the supplement ('suppl.') of P. Carpentier (Paris 1766); cited s. v.",
   "group": "scholars",
@@ -2138,6 +2241,10 @@
  },
  {
   "zunz": "Fabretti",
+  "variants": [
+   "Fabretti inscr.",
+   "Fabretti inscrip."
+  ],
   "en": "Fabretti",
   "full": "Raffaele Fabretti (1618-1700), Inscriptionum antiquarum quae in aedibus paternis asservantur explicatio, Rome 1699; cited by page",
   "group": "scholars",
@@ -2164,6 +2271,16 @@
   "first": "p0016"
  },
  {
+  "zunz": "Geiger's Zeitschrift",
+  "en": "Geiger's *Zeitschrift*",
+  "full": "Wissenschaftliche Zeitschrift für jüdische Theologie, ed. Abraham Geiger (from 1835), cited by volume (B.) and page; vol. 3 (1837) has Zunz's 'Analekten'",
+  "group": "scholars",
+  "basis": "certain",
+  "count": 1,
+  "first": "p0059",
+  "checked": "13-Dec-2026: jewishvirtuallibrary.org, art. 'Geiger, Abraham' (journal 1835-39)"
+ },
+ {
   "zunz": "Geiger: Was hat Mohammed",
   "en": "Geiger",
   "full": "Abraham Geiger (1810-1874), Was hat Mohammed aus dem Judenthume aufgenommen?, Bonn 1833",
@@ -2174,15 +2291,22 @@
  },
  {
   "zunz": "Gesenius über Punische Schrift",
+  "variants": [
+   "Gesenius"
+  ],
   "en": "Gesenius",
-  "full": "Wilhelm Gesenius (1786-1842), Paläographische Studien über phönizische und punische Schrift, Leipzig 1835",
+  "full": "Wilhelm Gesenius (1786-1842), Paläographische Studien über phönizische und punische Schrift, Leipzig: F. C. W. Vogel 1835; cited by page (S. 65)",
   "group": "scholars",
-  "basis": "probable",
+  "basis": "certain",
   "count": 1,
-  "first": "p0039"
+  "first": "p0039",
+  "checked": "13-Dec-2026: openlibrary.org/works/OL1496555W; JRAS review of the work"
  },
  {
   "zunz": "Giovanni l'Ebraismo",
+  "variants": [
+   "Giovanni"
+  ],
   "en": "Di Giovanni",
   "full": "Giovanni Di Giovanni (1699-1753), L'Ebraismo della Sicilia, Palermo 1748; cited by page",
   "group": "scholars",
@@ -2229,12 +2353,16 @@
  },
  {
   "zunz": "Herzog Elsassische Chronik",
+  "variants": [
+   "Herzog"
+  ],
   "en": "Hertzog",
   "full": "Bernhard Hertzog (1537-1596), Chronicon Alsatiae: Edelsasser Chronik, Strasbourg 1592; cited by book (B.) and page",
   "group": "scholars",
   "basis": "certain",
   "count": 16,
-  "first": "p0107"
+  "first": "p0107",
+  "checked": "13-Dec-2026: deutsche-biographie.de/sfz30367.html (Hertzog 1537-1596/97; Chronicon Alsatiae, Strasbourg 1592)"
  },
  {
   "zunz": "Hody",
@@ -2248,11 +2376,12 @@
  {
   "zunz": "Hottinger specim. Tigur.",
   "en": "Hottinger",
-  "full": "Johann Heinrich Hottinger (1620-1667), probably his Speculum Helvetico-Tigurinum (Zurich 1665) or a related specimen of Zurich history; exact title uncertain",
+  "full": "Johann Heinrich Hottinger (1620-1667), probably his Speculum Helvetico-Tigurinum (history of Zurich, 1665); Zunz's 'specim. Tigur.' does not match that title exactly, so the work is not certain",
   "group": "scholars",
   "basis": "probable",
   "count": 1,
-  "first": "p0074"
+  "first": "p0074",
+  "checked": "13-Dec-2026: Historisches Lexikon der Schweiz, art. 'Hottinger, Johann Heinrich' (works list)"
  },
  {
   "zunz": "jüdische Bibel (ed. Blitz)",
@@ -2270,7 +2399,8 @@
   "group": "scholars",
   "basis": "certain",
   "count": 7,
-  "first": "p0065"
+  "first": "p0065",
+  "checked": "13-Dec-2026: deutsche-digitale-bibliothek.de (König, Anton Balthasar, 1790); Jewish Encyclopedia 1906, art. 'Brandenburg'"
  },
  {
   "zunz": "Königshoven",
@@ -2279,16 +2409,21 @@
   "group": "scholars",
   "basis": "certain",
   "count": 23,
-  "first": "p0065"
+  "first": "p0065",
+  "checked": "13-Dec-2026: deutsche-digitale-bibliothek.de catalogue records (Strasbourg: J. Städel 1698, ed. Schilter)"
  },
  {
   "zunz": "Lehmann Speiersche Chronik",
+  "variants": [
+   "Lehmann"
+  ],
   "en": "Lehmann",
-  "full": "Christoph Lehmann (1568-1638), Chronica der Freyen Reichs Statt Speyr, ed. Frankfurt 1698; cited by page",
+  "full": "Christoph Lehmann (1570-1638, town clerk of Speyer), Chronica der Freyen Reichs Statt Speyr, first ed. Frankfurt 1612 (later editions up to 1711); the edition Zunz used is not stated; cited by page",
   "group": "scholars",
   "basis": "certain",
   "count": 7,
-  "first": "p0104"
+  "first": "p0104",
+  "checked": "13-Dec-2026: deutsche-biographie.de, art. 'Lehmann, Christoph' (Frankfurt 1612); a 1698 edition was not confirmed"
  },
  {
   "zunz": "Léon de Modene Cérémonies",
@@ -2337,6 +2472,9 @@
  },
  {
   "zunz": "Niebuhr Römische Geschichte",
+  "variants": [
+   "Niebuhr"
+  ],
   "en": "Niebuhr",
   "full": "Barthold Georg Niebuhr (1776-1831), Römische Geschichte, Berlin 1811-1832 (Th. 1, 3rd ed. 1828)",
   "group": "scholars",
@@ -2346,12 +2484,16 @@
  },
  {
   "zunz": "Nolde hist. Idumaea",
+  "variants": [
+   "Nolde"
+  ],
   "en": "Nolde",
-  "full": "Christian Nolde (Noldius, 1626-1683), Historia Idumaea, seu de vita et gestis Herodum diatribe (Franeker 1660; reprinted in Havercamp's Josephus)",
+  "full": "Christian Nolde (Noldius, 1626-1683), Historia Idumaea, seu de vita et gestis Herodum diatribe, Franeker: J. Arcerius 1660; cited by page",
   "group": "scholars",
-  "basis": "probable",
+  "basis": "certain",
   "count": 1,
-  "first": "p0041"
+  "first": "p0041",
+  "checked": "13-Dec-2026: Short-Title Catalogue Netherlands (STCN 195047451)"
  },
  {
   "zunz": "Oppenheim. Katalog",
@@ -2364,6 +2506,10 @@
  },
  {
   "zunz": "Preuves ... hist. géner. de Languedoc",
+  "variants": [
+   "Preuves",
+   "Preuves zu hist. géner. de Languedoc"
+  ],
   "en": "*Histoire générale de Languedoc*",
   "full": "Claude de Vic and Joseph Vaissète, Histoire générale de Languedoc, Paris 1730-1745; the documents (Preuves) of vol. 1 (1730), cited by number and column/page",
   "group": "scholars",
@@ -2373,12 +2519,18 @@
  },
  {
   "zunz": "Rapoport",
+  "variants": [
+   "Rapoport in R. Nathan",
+   "Rapoport in R. Hai",
+   "Rapoport Kalir"
+  ],
   "en": "Rapoport",
-  "full": "Solomon Judah Rapoport (1790-1867), biographies in Bikkurei ha-Ittim: R. Nathan (author of the Arukh; 1829), Kalir (1829), R. Hai Gaon (1828); cited by page (S.) or note (Anm.)",
+  "full": "Solomon Judah Rapoport (1786-1867), biographies of medieval scholars in Bikkurei ha-Ittim (Vienna): R. Nathan (author of the Arukh), Kalir and R. Hai Gaon, part of the series he began with Saadia (1828/29); cited by page (S.) or note (Anm.). The year of each biography was not checked",
   "group": "scholars",
   "basis": "certain",
   "count": 6,
-  "first": "p0033"
+  "first": "p0033",
+  "checked": "13-Dec-2026: en.wikipedia.org/wiki/Solomon_Judah_Loeb_Rapoport (life dates; the series in Bikkurei ha-Ittim)"
  },
  {
   "zunz": "Rivantella catal. codd.",
@@ -2442,11 +2594,12 @@
  {
   "zunz": "Schottel",
   "en": "Schottelius",
-  "full": "Justus Georg Schottelius (1612-1676), Ausführliche Arbeit von der Teutschen HaubtSprache, Braunschweig 1663 (its list of German names); cited by page",
+  "full": "Justus Georg Schottelius (1612-1676), Ausführliche Arbeit von der Teutschen HaubtSprache, Braunschweig: C. F. Zilliger 1663 (over 1,500 pages, so Zunz's S. 1057 and 1069 fit); cited by page",
   "group": "scholars",
-  "basis": "probable",
+  "basis": "certain",
   "count": 2,
-  "first": "p0126"
+  "first": "p0126",
+  "checked": "13-Dec-2026: deutsche-biographie.de/sfz79099.html; en.wikipedia.org/wiki/Justus_Georg_Schottelius"
  },
  {
   "zunz": "Schudt",
@@ -2455,16 +2608,22 @@
   "group": "scholars",
   "basis": "certain",
   "count": 37,
-  "first": "p0055"
+  "first": "p0055",
+  "checked": "13-Dec-2026: Jewish Encyclopedia 1906, art. 'Schudt'; catalogue records (Frankfurt und Leipzig 1714-18)"
  },
  {
   "zunz": "Schunck cod. dipl.",
+  "variants": [
+   "Schunck",
+   "Schunk"
+  ],
   "en": "Schunck",
-  "full": "Friedrich Christian Johann Schunck, Codex diplomaticus (Beyträge zur Mainzer Geschichte mit Urkunden), Mainz and Frankfurt 1797; cited by page",
+  "full": "Johann Peter Schunck (Schunk, 1744-1814, canon and historian at Mainz), Codex diplomaticus exhibens chartas historiam medii aevi illustrantes, Mainz 1797; cited by page",
   "group": "scholars",
-  "basis": "probable",
+  "basis": "certain",
   "count": 6,
-  "first": "p0065"
+  "first": "p0065",
+  "checked": "13-Dec-2026: deutsche-digitale-bibliothek.de item OCGJB7M3NP4ND6JZAAUS3WMNXK2USB6A (author Johann Peter Schunk, Moguntia 1797)"
  },
  {
   "zunz": "Selig Geschichte",
@@ -2483,7 +2642,8 @@
   "group": "scholars",
   "basis": "certain",
   "count": 34,
-  "first": "p0065"
+  "first": "p0065",
+  "checked": "13-Dec-2026: onlinebooks.library.upenn.edu, author page Senckenberg (vol. 1, Frankfurt: Fleischer 1734); later volumes not checked"
  },
  {
   "zunz": "Simonis onomastic.",
@@ -2515,6 +2675,9 @@
  },
  {
   "zunz": "Thomas de Pinedo",
+  "variants": [
+   "Pinedo annotat. ad Stephan. Byzant."
+  ],
   "en": "Pinedo",
   "full": "Thomas de Pinedo (1614-1679), edition of Stephanus of Byzantium, De urbibus, with commentary (Amsterdam 1678)",
   "group": "scholars",
@@ -2529,7 +2692,8 @@
   "group": "scholars",
   "basis": "certain",
   "count": 29,
-  "first": "p0065"
+  "first": "p0065",
+  "checked": "13-Dec-2026: ESTC T21895 via grubstreetproject.net; wellcomecollection.org (Oxford 1738)"
  },
  {
   "zunz": "Ulrich",
@@ -2538,7 +2702,8 @@
   "group": "scholars",
   "basis": "certain",
   "count": 42,
-  "first": "p0070"
+  "first": "p0070",
+  "checked": "13-Dec-2026: Historisches Lexikon der Schweiz, art. 'Ulrich, Johann Caspar'; kestenbaum.net (Basel 1768)"
  },
  {
   "zunz": "Ulysses Leben 1681",
@@ -2557,28 +2722,38 @@
   "group": "scholars",
   "basis": "certain",
   "count": 2,
-  "first": "p0066"
+  "first": "p0066",
+  "checked": "13-Dec-2026: archive.org UriBodleianOrientalMss1; en.wikipedia.org/wiki/Joannes_Uri"
  },
  {
   "zunz": "v. Hagen Jahrbuch",
   "en": "von der Hagen",
-  "full": "Friedrich Heinrich von der Hagen (ed.), Germania: Neues Jahrbuch der Berlinischen Gesellschaft für deutsche Sprache und Alterthumskunde, vol. 1, Berlin 1836",
+  "full": "Germania (Berlin: C. F. Plahn 1836-1853), the 'Neues Jahrbuch' of the Berlinische Gesellschaft für deutsche Sprache und Alterthumskunde, with Friedrich Heinrich von der Hagen; vol. 1 = 1836. Zunz's title 'Jahrbuch für deutsche Sprache' fits; page 177 not compared",
   "group": "scholars",
   "basis": "probable",
   "count": 1,
-  "first": "p0129"
+  "first": "p0129",
+  "checked": "13-Dec-2026: libcat.library.tamu.edu record in00003285130 (Germania, Berlin 1836-1853)"
  },
  {
   "zunz": "Wachter specim. glossar.",
   "en": "Wachter",
-  "full": "Johann Georg Wachter (1673-1757), Specimen glossarii germanici, Leipzig 1727",
+  "full": "Johann Georg Wachter (1663-1757 per Deutsche Biographie; other sources give 1673), Glossarium Germanicum ... Specimen ex ampliore farragine decerptum, Leipzig: J. Schuster 1727; cited by page (p. 194)",
   "group": "scholars",
-  "basis": "probable",
+  "basis": "certain",
   "count": 1,
-  "first": "p0119"
+  "first": "p0119",
+  "checked": "13-Dec-2026: deutsche-biographie.de/sfz84172.html; swisscollections catalogue record (Leipzig, Schuster 1727)"
  },
  {
   "zunz": "Wagenseil",
+  "variants": [
+   "Wagenseil confut. Toldos",
+   "Wagenseil confutat. Toldos",
+   "Wagenseil de civitate Norimb.",
+   "de civitate Norimb.",
+   "Meister-Singer"
+  ],
   "en": "Wagenseil",
   "full": "Johann Christoph Wagenseil (1633-1705): Tela ignea Satanae (Altdorf 1681) with the 'Confutatio libri Toldos Jeschu' ('confut. Toldos'); De sacri Rom. imperii libera civitate Noribergensi commentatio (Altdorf 1697, 'de civitate Norimb.') with the appended Buch von der Meister-Singer holdseligen Kunst ('Meister-Singer')",
   "group": "scholars",
@@ -2588,6 +2763,9 @@
  },
  {
   "zunz": "Wesseling",
+  "variants": [
+   "Wesseling de Judaeor. archont."
+  ],
   "en": "Wesseling",
   "full": "Peter Wesseling (1692-1764), Diatribe de Judaeorum archontibus ad inscriptionem Berenicensem, Utrecht 1738; cited by page",
   "group": "scholars",
@@ -2615,7 +2793,8 @@
   "group": "scholars",
   "basis": "certain",
   "count": 44,
-  "first": "p0028"
+  "first": "p0028",
+  "checked": "13-Dec-2026: en.wikipedia.org/wiki/Johann_Christoph_Wolf; Jewish Encyclopedia 1906, art. 'Wolf, Johann Christoph'"
  },
  {
   "zunz": "Würdtwein nova subsidia",
@@ -2633,7 +2812,8 @@
   "group": "scholars",
   "basis": "certain",
   "count": 74,
-  "first": "p0065"
+  "first": "p0065",
+  "checked": "13-Dec-2026: kestenbaum.net and kedem-auctions.com (Nuremberg: G. P. Monath 1755, 164 pp.)"
  },
  {
   "zunz": "Würfel die Judengemeinde zu Fürth",
@@ -2665,7 +2845,8 @@
   "group": "scholars",
   "basis": "certain",
   "count": 13,
-  "first": "p0016"
+  "first": "p0016",
+  "checked": "13-Dec-2026: Cornell exhibit record (Berlin: A. Asher 1832)"
  },
  {
   "zunz": "Zunz Analekten",
@@ -2687,6 +2868,9 @@
  },
  {
   "zunz": "catal. Oppenh. ms.",
+  "variants": [
+   "Catalog. Oppenh. ms."
+  ],
   "en": "Oppenheim MS catalogue",
   "full": "The manuscript part of the catalogue of David Oppenheim's library (catalogue 'ms.' = manuscripts), cited by folio and column",
   "group": "manuscripts",
@@ -2722,7 +2906,8 @@
   "group": "manuscripts",
   "basis": "certain",
   "count": 15,
-  "first": "p0050"
+  "first": "p0050",
+  "checked": "13-Dec-2026: sammlungen.ub.uni-frankfurt.de (Parma 1803, 3 vols, 1,377 codices); Cambridge reissue"
  },
  {
   "zunz": "cod. Uffenb.",

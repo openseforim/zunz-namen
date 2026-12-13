@@ -23,9 +23,13 @@ Reader: <https://openseforim.org/zunz-namen/>
 | 12 | The answer to the Prussian order on first names | 99–112 | Translated |
 | 13 | German names and the closing argument | 112–125 | Translated |
 
-The whole book is translated (13-Dec-2026). The book's list of corrections (image 138, 34
-corrections) is applied; each place has a ⚠ note with the reading of the print. Open: the identifications of Zunz's sources and his references are not checked;
-the English of Parts 3 to 13 was made by one agent for each part and was not read a second time.
+The whole book is translated (13-Dec-2026). The book's list of corrections (image 138, 34 corrections) is applied;
+each place has a ⚠ note with the reading of the print. Each part had a second reading by a fresh reader (German
+against the scan, English against the German); the result for each part and the open decisions are in
+`data/REVIEW.md`. Zunz's references to the Bible, the Mishnah, the Tosefta and the two Talmuds were checked against
+the Sefaria texts (`data/REFCHECK.md`: 271 of 297 found at the place, 4 near it); his other references are not
+checked. Companion pages: background for the reader (`BACKGROUND.md`, sources in `RESEARCH.md`), sources and
+abbreviations, index of names.
 
 ## Sources and method
 
