@@ -86,6 +86,10 @@ table.srcs th,table.srcs td{text-align:left;vertical-align:top;padding:.3em .6em
 table.srcs th{font:600 .72rem/1.4 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--muted,#888)}
 table.srcs td:first-child{white-space:nowrap}
 table.srcs small,.basis{color:var(--muted,#888)}
+table.names{max-width:46rem}
+table.names td:first-child{width:38%}
+table.names td:nth-child(2){width:32%;white-space:normal}
+.names-nav{font:600 .9rem/2 system-ui,sans-serif;letter-spacing:.03em}
 """
 
 
@@ -193,7 +197,54 @@ LIST_HEAD = ('<div class="row li lihead" aria-hidden="true"><span class="ln"></s
 HEADNAME = re.compile(r"^((?:\{page:p\d{3}\}\s*)?)(\*[^*]+\*(?=[\s,.;:(\[⟦]|$)|[^,(\[*]+?(?=[,.(\[]|\s*$))")
 
 
-def list_row(num, i, mark, h, x, after_list):
+NAMES = []      # (name as printed, English form or "", part, row, page label): the index of names
+
+
+def names_page():
+    """docs/names.html: every head name of the lists, in alphabetical order, with a link to its row."""
+    import unicodedata
+    if not NAMES:
+        return ""
+    def key(n):
+        s = unicodedata.normalize("NFD", n[0].replace("ß", "ss")).casefold()
+        return "".join(c for c in s if c.isalnum() or c == " ")
+    rows = sorted(NAMES, key=key)
+    letters, body, last = [], [], ""
+    for r in rows:
+        L = (key(r) or "?")[0].upper()
+        if L != last:
+            if last:
+                body.append("</tbody></table>")
+            letters.append(L)
+            body.append(f'<h2 id="l-{L}">{L}</h2>\n<table class="srcs names"><thead><tr><th>Name, as Zunz prints it</th>'
+                        f'<th>English form</th><th>Where</th></tr></thead><tbody>')
+            last = L
+        name, form, num, i, pg = r
+        body.append(f'<tr><td lang="de"><i>{spans(e(name))}</i></td><td>{("<i>" + e(form) + "</i>") if form else ""}</td>'
+                    f'<td><a href="part-{num:02d}.html#u{i}">Part {num}, p. {e(pg)}</a></td></tr>')
+    body.append("</tbody></table>")
+    nav = " · ".join(f'<a href="#l-{L}">{L}</a>' for L in letters)
+    page = HEAD.format(title=f"Index of names — {C.SHORT}") + f"""<header class="chapter">
+<nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Index of names</span></nav>
+<p class="title-he src" lang="de" dir="ltr">{C.TITLE_HE}</p>
+<h1>Index of names</h1>
+<p class="sub">The {len(rows):,} names at the head of an entry in Zunz's lists, in one alphabet, each with its part
+and printed page. A name that stands in more than one list has a line for each. Names that Zunz gives only inside
+his running text are not here: use the search of this work.</p>
+<p class="names-nav">{nav}</p>
+</header>
+<article class="bgnote">
+{chr(10).join(body)}
+</article>
+</body>
+</html>
+"""
+    (DOCS / "names.html").write_text(page, encoding="utf-8")
+    print(f"wrote docs/names.html: {len(rows)} names")
+    return '<p class="about-link"><a href="names.html">Index of names →</a></p>\n'
+
+
+def list_row(num, i, mark, h, x, after_list, pg=""):
     """One entry of a list of names, as a table row: the name as printed, its English form (empty when the name
     stays as printed), the sources and remarks in English. English block: 'FORM || REST' ('=': as printed)."""
     if "||" not in x:
@@ -206,6 +257,7 @@ def list_row(num, i, mark, h, x, after_list):
     if not m.group(2).startswith("*"):
         name = m.group(1) + "*" + m.group(2) + "*"
     cls = "row li" + (f" jn {mark.split()[1]}" if " " in mark else "")
+    NAMES.append((m.group(2).strip("*").strip(), "" if form == "=" else re.sub(r"[*⟨⟩\[\]]", "", form), num, i, pg))
     full = e(re.sub(r"[*⟦⟧]|\{page:p\d{3}\}", "", h).strip(), quote=True)
     row = (f'<div class="{cls}" id="u{i}" data-label="row {i}"><a class="ln" href="#u{i}">{i}</a>'
            f'<p class="nm he src" lang="de" dir="ltr" title="{full}">{fmt_de(name)}'
@@ -285,7 +337,9 @@ def part_page(num):
         if "cont" in mark:
             cls += " cont"
         if mark.startswith("li"):
-            rows.append(list_row(num, i, mark, h, x, pairs[i - 2][0][1].startswith("li") if i > 1 else False))
+            first = TOK.match(h)
+            rows.append(list_row(num, i, mark, h, x, pairs[i - 2][0][1].startswith("li") if i > 1 else False,
+                                 page_label(first.group(1) if first else cur) if (first or cur) else ""))
             cur = ([m.group(1) for m in TOK.finditer(h)] or [cur])[-1]
             continue
         starts = [m.group(1) for m in TOK.finditer(h)]
@@ -350,7 +404,7 @@ def main():
         sys.exit(0)
     for k in sorted(PARTS):
         part_page(k)
-    oslib.index_page(ROOT, DOCS, C, sources_page() + oslib.toc_parts(PARTS, C.REST))
+    oslib.index_page(ROOT, DOCS, C, sources_page() + names_page() + oslib.toc_parts(PARTS, C.REST))
     oslib.background_page(ROOT, DOCS, C)
     oslib.work_json(DOCS, C.WORK)
 
