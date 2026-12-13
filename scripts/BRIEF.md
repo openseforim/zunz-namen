@@ -151,3 +151,27 @@ Do not change any other file. Do not run OCR tools or network calls. Do not star
 Pages done and the unit and footnote counts of each part; where each part's last paragraph ends (does it run on to
 the next image?); the changes to the OCR text that you made from the scan (page, old, new); the ⚠ notes; anything
 the editor must decide.
+
+## Parts 4 to 13: several agents at the same time (13-Dec-2026)
+
+Each agent has one part = a run of whole scan images (see `PARTS` in `scripts/config.py`). Rules for this:
+
+- Write only the files of your part: `data/de/pNNN.txt` of your images, `data/en/part-NN.en.txt`,
+  `part-NN.fn.en.txt`, `part-NN.notes.json`. Do not change `scripts/config.py`, other parts' files, or git.
+- **Where a part begins and ends.** A paragraph or list entry (and a footnote) that starts on the last image of a
+  part and runs on to the next image belongs to the part where it starts: the agent of that part reads its end on
+  the next image and writes it at the end of its own last page file. The agent of the next part leaves that run-on
+  text out and starts its first page file with the first NEW paragraph, heading or list entry of the image. So:
+  look at the image before your first one to see if your first lines are the end of something (then leave them
+  out), and look at the image after your last one to finish your last paragraph or entry.
+- Page images for the reader: `py -3.13 -I scripts/make_scans.py pNNN pNNN ...` for your images.
+- Check: `py -3.13 -I scripts/build_site.py --check NN` (your part only; it must end with "check passed"). Do not
+  run the builder without `--check`.
+- The book's own list of corrections is `hebpass\namen\p0138.txt` ("S. 3. Z. 7. v. u. st. X lies: Y" = page 3,
+  line 7 from the bottom, for X read Y). Do not apply it. Where a correction concerns one of your printed pages,
+  keep the text as printed and add a ⚠ note at the place: "Zunz's list of corrections: for X read Y".
+- Columns of bare names (the tables of names on printed pp. 103–106 and similar): each name is a list entry
+  (`- *Name*`), in reading order down each column, column after column; English `FORM ||`.
+- In the report, also give: a title for the part (a few words, as "Greek and Roman names") and a one-sentence
+  subtitle that says what the part contains; and whether you left run-on text out at the start or added run-on
+  text at the end.

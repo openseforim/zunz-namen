@@ -35,7 +35,9 @@ CALL = re.compile(r"\s?⟦(\*{1,3})⟧")
 HEB = re.compile(r"[֑-ׇא-ת][֑-ׇא-ת׳״'\" ־]*[֑-ׇא-ת׳״]|[א-ת]")
 GRK = re.compile(r"[Ͱ-Ͽἀ-῿]+(?: [Ͱ-Ͽἀ-῿]+)*")
 
-PARTS = C.PARTS
+# a part whose English is not written yet is left out of the site
+PARTS = {k: v for k, v in C.PARTS.items() if (ROOT / "data" / "en" / f"part-{k:02d}.en.txt").exists()
+         or "--check" in sys.argv}
 PRINTED = {}  # page file -> printed page number (from the first line '@ N')
 
 sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
@@ -341,6 +343,10 @@ prints; his references are kept as he gives them. Spelling is as printed in 1837
 def main():
     DOCS.mkdir(exist_ok=True)
     (DOCS / "style.css").write_text(STYLE, encoding="utf-8")
+    if "--check" in sys.argv:        # one part only (for an agent): counts and marks; writes that part's page
+        part_page(int(sys.argv[sys.argv.index("--check") + 1]))
+        print("check passed")
+        sys.exit(0)
     for k in sorted(PARTS):
         part_page(k)
     oslib.index_page(ROOT, DOCS, C, sources_page() + oslib.toc_parts(PARTS, C.REST))

@@ -41,6 +41,16 @@ PARTS = {
     3: ("Greek and Roman names",
         "The list of the Greek and Latin names that Jews bore before and after the reign of Herod, each with its sources",
         ["p021+2"] + _pages(22, 32) + ["p033-1"]),
+    4: ("Part 4", "", ["p033+1"] + _pages(34, 46)),
+    5: ("Part 5", "", _pages(47, 53)),
+    6: ("Part 6", "", _pages(54, 64)),
+    7: ("Part 7", "", _pages(65, 73)),
+    8: ("Part 8", "", _pages(74, 83)),
+    9: ("Part 9", "", _pages(84, 94)),
+    10: ("Part 10", "", _pages(95, 102)),
+    11: ("Part 11", "", _pages(103, 110)),
+    12: ("Part 12", "", _pages(111, 124)),
+    13: ("Part 13", "", _pages(125, 137)),
 }
 
 ABOUT = """Leopold Zunz (1794–1886), the founder of the academic study of Judaism (<i>Wissenschaft des
