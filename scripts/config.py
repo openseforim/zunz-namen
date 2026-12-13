@@ -38,6 +38,9 @@ PARTS = {
         "Names as a secret history; the Hebrew names of the Bible; the Aramaic, Persian and Greek names that "
         "came in after the exile",
         _pages(13, 20) + ["p021-2"]),
+    3: ("Greek and Roman names",
+        "The list of the Greek and Latin names that Jews bore before and after the reign of Herod, each with its sources",
+        ["p021+2"] + _pages(22, 32) + ["p033-1"]),
 }
 
 ABOUT = """Leopold Zunz (1794–1886), the founder of the academic study of Judaism (<i>Wissenschaft des

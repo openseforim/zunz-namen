@@ -46,6 +46,10 @@ read_blocks, split_spec, italics = oslib.read_blocks, oslib.split_spec, oslib.it
 STYLE = """/* Namen der Juden: the source column is German (left to right, Latin type) with Hebrew and Greek words inside */
 .row > p.he.src{font-family:"Noto Serif",Georgia,serif!important;font-size:1rem;direction:ltr;text-align:left;line-height:1.65}
 .row.head > p.he.src{text-align:left}
+/* the German has the muted text colour and a slightly smaller size, as in the Lewysohn reader, so that the eye
+   tells the source from the translation; the names in the list tables keep the full colour */
+.row > p.he.src{color:var(--os-muted,var(--muted,#6b665e));font-size:.96rem}
+.row.li > p.nm.he.src{color:inherit}
 .row > p.he.src [lang="he"]{font-size:1.15em;unicode-bidi:isolate}
 .row > p.en [lang="he"]{font-size:1.12em;unicode-bidi:isolate}
 p.title-he.src{font-family:"Noto Serif",Georgia,serif!important;direction:ltr;text-align:left;font-style:italic}
@@ -53,6 +57,26 @@ p.title-he.src{font-family:"Noto Serif",Georgia,serif!important;direction:ltr;te
 .row.jn > p{border-left:2px solid var(--muted,#888);padding-left:.6em}
 .row.jn.j1 > p{border-top-left-radius:4px}
 .row.fnrow > p.he.src{font-size:.9rem}
+/* a list of names: a table (name as printed, English form, sources), not two columns of text */
+.prose .row.li{grid-template-columns:2.4rem minmax(7em,1.1fr) minmax(6em,1fr) 3.4fr;padding-top:3px;padding-bottom:3px}
+.row.li > p{font-size:.95rem;line-height:1.5}
+.row.li > p.nm{font-size:.95rem}
+.row.li.lihead > p{font:600 .72rem/1.4 system-ui,sans-serif!important;letter-spacing:.04em;text-transform:uppercase;color:var(--muted,#888);font-style:normal}
+.row.li.lihead{border-bottom:1px solid var(--rule,rgba(128,128,128,.35));margin-top:.8em}
+.row.li.jn > p.nm{border-left:2px solid var(--muted,#888);padding-left:.5em}
+.row.li.jn > p.sf,.row.li.jn > p.sr{border-left:0;padding-left:0}
+@media (max-width:760px){
+  .prose .row.li{display:block;padding:5px 2px}
+  .row.li > a.ln,.row.li.lihead{display:none}
+  .row.li > p{display:inline}
+  .row.li > p.sf:not(:empty)::before{content:" = "}
+  .row.li > p.sr::before{content:" · ";color:var(--muted,#888)}
+}
+table.srcs{border-collapse:collapse;width:100%;font-size:.95rem;margin:.4em 0 1.6em}
+table.srcs th,table.srcs td{text-align:left;vertical-align:top;padding:.3em .6em .3em 0;border-bottom:1px solid var(--rule,rgba(128,128,128,.3))}
+table.srcs th{font:600 .72rem/1.4 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--muted,#888)}
+table.srcs td:first-child{white-space:nowrap}
+table.srcs small,.basis{color:var(--muted,#888)}
 """
 
 
@@ -114,9 +138,9 @@ def parse_pages(stems):
                 units.append(("h", "", tok + s.lstrip("# ").strip())); open_par = False
                 continue
             mark = ""
-            if s[:2] in ("{ ", "| "):
-                mark, s = ("j1" if s[0] == "{" else "j2"), s[2:]
-            if open_par and units and units[-1][0] == "p":
+            if s[:2] in ("- ", "{ ", "| "):      # an entry of a list of names; '{' and '|': joined by a brace
+                mark, s = {"-": "li", "{": "li j1", "|": "li j2"}[s[0]], s[2:]
+            if open_par and not mark and units and units[-1][0] == "p":
                 k0, m0, t0 = units[-1]
                 units[-1] = (k0, m0, t0 + " " + tok + s)
             else:
@@ -155,6 +179,77 @@ def spans_outside_tags(text):
     return "".join(p if p.startswith("<") else spans(p) for p in re.split(r"(<[^>]+>)", text))
 
 
+LIST_HEAD = ('<div class="row li lihead" aria-hidden="true"><span class="ln"></span><p class="nm">Name, as Zunz prints it</p>'
+             '<p class="sf">English form</p><p class="sr">Sources and remarks</p></div>')
+HEADNAME = re.compile(r"^((?:\{page:p\d{3}\}\s*)?)(\*[^*]+\*|[^,(\[]+?)(?=[,.(\[]|\s*$)")
+
+
+def list_row(num, i, mark, h, x, after_list):
+    """One entry of a list of names, as a table row: the name as printed, its English form (empty when the name
+    stays as printed), the sources and remarks in English. English block: 'FORM || REST' ('=': as printed)."""
+    if "||" not in x:
+        sys.exit(f"part {num}: row {i} is a list entry; its English block needs 'FORM || REST': {x[:60]}")
+    form, rest = [s.strip() for s in x.split("||", 1)]
+    m = HEADNAME.match(h)
+    if not m:
+        sys.exit(f"part {num}: row {i}: no name at the head of the list entry: {h[:60]}")
+    name = m.group(1) + m.group(2)
+    if not m.group(2).startswith("*"):
+        name = m.group(1) + "*" + m.group(2) + "*"
+    cls = "row li" + (f" jn {mark.split()[1]}" if " " in mark else "")
+    full = e(re.sub(r"[*⟦⟧]|\{page:p\d{3}\}", "", h).strip(), quote=True)
+    row = (f'<div class="{cls}" id="u{i}" data-label="row {i}"><a class="ln" href="#u{i}">{i}</a>'
+           f'<p class="nm he src" lang="de" dir="ltr" title="{full}">{fmt_de(name)}</p>'
+           f'<p class="sf en">{"" if form == "=" else fmt_en("*" + form + "*")}</p>'
+           f'<p class="sr en">{fmt_en(rest)}</p></div>')
+    return row if after_list else LIST_HEAD + "\n" + row
+
+
+def sources_page():
+    """docs/sources.html from data/abbreviations.json: Zunz's short references, the English short forms of the
+    translation, and what each one is."""
+    f = ROOT / "data" / "abbreviations.json"
+    if not f.exists():
+        return ""
+    groups = [("general", "General abbreviations"), ("bible", "Books of the Bible"),
+              ("rabbinic", "Mishnah, Talmud and Midrash"), ("ancient", "Ancient authors and inscriptions"),
+              ("chronicles", "Hebrew chronicles and travel books"),
+              ("responsa", "Responsa and other Hebrew books"), ("manuscripts", "Manuscripts"),
+              ("scholars", "Scholars, catalogues and periodicals of the 16th to 19th centuries")]
+    items = json.loads(f.read_text(encoding="utf-8"))
+    known = {g for g, _ in groups}
+    body = []
+    for g, label in groups + [("", "Other")]:
+        rows = [x for x in items if (x.get("group") == g if g else x.get("group") not in known)]
+        if not rows:
+            continue
+        trs = []
+        for x in sorted(rows, key=lambda r: r["zunz"].lower()):
+            var = ("; ".join(x.get("variants") or []))
+            mark = {"probable": " <span class=\"basis\">(probable)</span>",
+                    "guess": " <span class=\"basis\">(not certain)</span>"}.get(x.get("basis"), "")
+            trs.append(f'<tr><td lang="de">{spans(e(x["zunz"]))}{("<br><small>" + spans(e(var)) + "</small>") if var else ""}</td>'
+                       f'<td>{italics(e(x.get("en", "")))}</td><td>{spans(italics(e(x.get("full", ""))))}{mark}</td></tr>')
+        body.append(f'<h2>{label}</h2>\n<table class="srcs"><thead><tr><th>Zunz</th><th>In the English</th>'
+                    f'<th>Source</th></tr></thead><tbody>\n' + "\n".join(trs) + "\n</tbody></table>")
+    page = HEAD.format(title=f"Sources and abbreviations — {C.SHORT}") + f"""<header class="chapter">
+<nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Sources</span></nav>
+<p class="title-he src" lang="de" dir="ltr">{C.TITLE_HE}</p>
+<h1>Zunz's sources and abbreviations</h1>
+<p class="sub">The short references of the book, the short English forms that the translation uses for them, and
+what each one is. The identifications are the editor's; Zunz gives no list. "Not certain" marks a guess.</p>
+</header>
+<article class="bgnote">
+{chr(10).join(body)}
+</article>
+</body>
+</html>
+"""
+    (DOCS / "sources.html").write_text(page, encoding="utf-8")
+    print(f"wrote docs/sources.html: {len(items)} entries")
+    return '<p class="about-link"><a href="sources.html">Zunz\'s sources and abbreviations →</a></p>\n'
+
+
 def part_page(num):
     title, subtitle, stems = PARTS[num]
     units, notes = parse_pages(stems)
@@ -179,22 +274,24 @@ def part_page(num):
         cls = "row head" if kind == "h" else "row"
         if "cont" in mark:
             cls += " cont"
-        if mark.split(" ")[0] in ("j1", "j2"):
-            cls += f" jn {mark.split(' ')[0]}"
-            x = re.sub(r"^[{|] ", "", x)
+        if mark.startswith("li"):
+            rows.append(list_row(num, i, mark, h, x, pairs[i - 2][0][1].startswith("li") if i > 1 else False))
+            cur = ([m.group(1) for m in TOK.finditer(h)] or [cur])[-1]
+            continue
         starts = [m.group(1) for m in TOK.finditer(h)]
         pg = ([cur] if cur and not h.startswith("{page:") else []) + starts
         cur = starts[-1] if starts else cur
         nums = [page_label(s) for s in pg]
         lab = f"row {i}, " + (f"p. {nums[0]}" if len(nums) == 1 else f"pp. {nums[0]}–{nums[-1]}")
         rows.append(f'<div class="{cls}" id="u{i}" data-label="{lab}"><a class="ln" href="#u{i}">{i}</a>'
-                    f'<p class="en">{fmt_en(x)}</p><p class="he src" lang="de" dir="ltr">{fmt_de(h)}</p></div>')
+                    f'<p class="he src" lang="de" dir="ltr">{fmt_de(h)}</p><p class="en">{fmt_en(x)}</p></div>')
     fnrows = []
     for (stem, n, h), x in zip(notes, fn_en):
         x = re.sub(r"^\d+\)\s*", "", x)
         fnrows.append(f'<div class="row fnrow" id="fn-{n}" data-label="note {n} (p. {page_label(stem)})"><a class="ln back" href="#fnref-{n}" title="Back to the text">{n}<span aria-hidden="true"> ↩</span></a>'
-                      f'<p class="en">{fmt_en(x)} <a class="fnback" href="#fnref-{n}">↩ back to the text</a></p><p class="he src" lang="de" dir="ltr">{spans(italics(e(h, quote=False)))}'
-                      f' <span class="fnpage">(p. {page_label(stem)})</span></p></div>')
+                      f'<p class="he src" lang="de" dir="ltr">{spans(italics(e(h, quote=False)))}'
+                      f' <span class="fnpage">(p. {page_label(stem)})</span></p>'
+                      f'<p class="en">{fmt_en(x)} <a class="fnback" href="#fnref-{n}">↩ back to the text</a></p></div>')
     marks = set(re.findall(r"⚠(\d+)", " ".join(en + fn_en)))
     if marks - set(warn):
         sys.exit(f"part {num}: notes missing for ⚠{sorted(marks - set(warn))}")
@@ -208,7 +305,8 @@ def part_page(num):
 <h1>{e(title)}</h1>
 <p class="sub">{e(subtitle)}</p>
 <details class="about"><summary>About this text</summary>
-<p class="meta">Pp. {pages} ({C.EDITION}). One row is one heading, one paragraph or, in the lists, one name; a long paragraph is divided into rows at
+<p class="meta">Pp. {pages} ({C.EDITION}). One row is one heading or one paragraph; a list of names is a table (the name as Zunz prints it, its English
+form where it has one, and Zunz's sources in English); a long paragraph is divided into rows at
 sentence ends by the editor (a row that continues a paragraph has no indent mark of its own). Boxes
 marked "p. N" in the German show where a printed page begins; they link to {C.SCAN_NAME}, and the <b>Scan</b> button
 at the top shows the page beside the text. A line at the left of a group of rows stands for a brace of the print.
@@ -238,7 +336,7 @@ def main():
     (DOCS / "style.css").write_text(STYLE, encoding="utf-8")
     for k in sorted(PARTS):
         part_page(k)
-    oslib.index_page(ROOT, DOCS, C, oslib.toc_parts(PARTS, C.REST))
+    oslib.index_page(ROOT, DOCS, C, sources_page() + oslib.toc_parts(PARTS, C.REST))
     oslib.background_page(ROOT, DOCS, C)
     oslib.work_json(DOCS, C.WORK)
 

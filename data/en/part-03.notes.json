@@ -1,0 +1,26 @@
+{
+ "1": {
+  "he": "Andronicus, ib. 13, 3 4.",
+  "note": "No comma between 3 and 4 in the print (p. 9, image 21); probably Josephus, Ant. 13, 3, 4. Kept as printed."
+ },
+ "2": {
+  "he": "Autolaus, (vielleicht אבטולס, Baba kama f. 83 a; vgl. Pitholaus.",
+  "note": "The bracket opened before 'vielleicht' is not closed in the print; it is not clear where Zunz meant it to end. Kept as printed."
+ },
+ "3": {
+  "he": "Hebdomos (Septimus), vielleicht אבדומה jerus. Berachot",
+  "note": "The Hebrew word is unpointed and its reading is in doubt (REVIEW.md, p0027 line 6): the last letter is read as he, not ḥet; the third letter as dalet. Transliteration accordingly."
+ },
+ "4": {
+  "he": "Verus (Βῆρος), s. Berachot f. 75 b.",
+  "note": "Tractate Berakhot of the Babylonian Talmud ends at fol. 64a; the reference cannot be right as printed (perhaps another tractate or folio). Kept as printed, not corrected."
+ },
+ "5": {
+  "he": "bei Ebedjesu p. 104 דמניס",
+  "note": "The Hebrew word is in doubt (REVIEW.md, p0031 line 21): faint marks above the letters, points not read. Transliteration is a guess from the consonants."
+ },
+ "6": {
+  "he": "vermuthlich derselbe Name ist הולס",
+  "note": "The first letter is read as he (REVIEW.md, p0032 line 20); it may be ḥet (Ḥulas). Transliteration accordingly."
+ }
+}

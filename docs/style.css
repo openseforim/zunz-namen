@@ -1,6 +1,10 @@
 /* Namen der Juden: the source column is German (left to right, Latin type) with Hebrew and Greek words inside */
 .row > p.he.src{font-family:"Noto Serif",Georgia,serif!important;font-size:1rem;direction:ltr;text-align:left;line-height:1.65}
 .row.head > p.he.src{text-align:left}
+/* the German has the muted text colour and a slightly smaller size, as in the Lewysohn reader, so that the eye
+   tells the source from the translation; the names in the list tables keep the full colour */
+.row > p.he.src{color:var(--os-muted,var(--muted,#6b665e));font-size:.96rem}
+.row.li > p.nm.he.src{color:inherit}
 .row > p.he.src [lang="he"]{font-size:1.15em;unicode-bidi:isolate}
 .row > p.en [lang="he"]{font-size:1.12em;unicode-bidi:isolate}
 p.title-he.src{font-family:"Noto Serif",Georgia,serif!important;direction:ltr;text-align:left;font-style:italic}
@@ -8,3 +12,23 @@ p.title-he.src{font-family:"Noto Serif",Georgia,serif!important;direction:ltr;te
 .row.jn > p{border-left:2px solid var(--muted,#888);padding-left:.6em}
 .row.jn.j1 > p{border-top-left-radius:4px}
 .row.fnrow > p.he.src{font-size:.9rem}
+/* a list of names: a table (name as printed, English form, sources), not two columns of text */
+.prose .row.li{grid-template-columns:2.4rem minmax(7em,1.1fr) minmax(6em,1fr) 3.4fr;padding-top:3px;padding-bottom:3px}
+.row.li > p{font-size:.95rem;line-height:1.5}
+.row.li > p.nm{font-size:.95rem}
+.row.li.lihead > p{font:600 .72rem/1.4 system-ui,sans-serif!important;letter-spacing:.04em;text-transform:uppercase;color:var(--muted,#888);font-style:normal}
+.row.li.lihead{border-bottom:1px solid var(--rule,rgba(128,128,128,.35));margin-top:.8em}
+.row.li.jn > p.nm{border-left:2px solid var(--muted,#888);padding-left:.5em}
+.row.li.jn > p.sf,.row.li.jn > p.sr{border-left:0;padding-left:0}
+@media (max-width:760px){
+  .prose .row.li{display:block;padding:5px 2px}
+  .row.li > a.ln,.row.li.lihead{display:none}
+  .row.li > p{display:inline}
+  .row.li > p.sf:not(:empty)::before{content:" = "}
+  .row.li > p.sr::before{content:" · ";color:var(--muted,#888)}
+}
+table.srcs{border-collapse:collapse;width:100%;font-size:.95rem;margin:.4em 0 1.6em}
+table.srcs th,table.srcs td{text-align:left;vertical-align:top;padding:.3em .6em .3em 0;border-bottom:1px solid var(--rule,rgba(128,128,128,.3))}
+table.srcs th{font:600 .72rem/1.4 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--muted,#888)}
+table.srcs td:first-child{white-space:nowrap}
+table.srcs small,.basis{color:var(--muted,#888)}

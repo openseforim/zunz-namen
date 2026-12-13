@@ -54,9 +54,12 @@ The next paragraph, on one line.
   English of a paragraph must have the same count of `¦`, and each piece must hold the same sentences. Never put
   a mark inside a sentence or inside a bracket. The mark may stand in any page file that the paragraph runs
   through.
-- **Lists of names:** each entry of a list (a name with its sources) is a paragraph of its own. Where a brace of
-  the print joins two or more entries, keep each entry as its own paragraph and start the first of them with `{ `
-  and each of the others with `| ` (a mark for the builder; do not keep the OCR's `(`, `[` or `{` for the brace).
+- **Lists of names:** each entry of a list (a name with its sources; hanging lines belong to their entry) is a
+  paragraph of its own and starts with `- ` (hyphen, space): `- *Klar*, M. Minz N. 52.` The name at the head of
+  the entry is in italics in the print: write it `*Name*`. Where a brace of the print joins two or more entries,
+  keep each entry as its own paragraph and start the first of them with `{ ` and each of the others with `| ` in
+  place of `- ` (marks for the builder; do not keep the OCR's `(`, `[` or `{` for the brace). A list is shown in
+  the reader as a table, not as two columns of text (see "List entries" below).
 - **Headings** (a centred or numbered title line such as `1. Arabische Namen.`): `# ` and the text.
 - **Italics and spaced-out type** of the print: `*word*`. The names in the lists are in italics.
 - **Hebrew and Greek** as printed, in their own letters, at their place in the sentence (logical order). Keep the
@@ -86,10 +89,22 @@ Translation rules (the owner wants close, literal, academic English):
 
 - Stay close to the German: keep the order of the clauses where English allows, do not smooth, do not shorten,
   do not add. Zunz's long sentences stay long. Plain words; no flourish.
-- **Names are the data of this book.** Give every name in the form that Zunz prints (*Chanin*, *Jehuda*,
-  *Oschaja*, *Schemarja*): do not change it to an English form, also not for biblical names, and keep his italics
-  with `*...*`. Names of authors and places in running prose take their usual English form (Josephus, Jerusalem,
-  Judah Maccabee) when Zunz gives the usual German form.
+- **Names** (owner's rule of 13-Dec-2026; the German column beside the English always shows Zunz's own form):
+  - Biblical, rabbinic, Hebrew and Aramaic names: the standard English form. A name with a usual English form
+    takes it (*Jehuda* = *Judah*, *Serubabel* = *Zerubbabel*, *Jesaja* = *Isaiah*, *Mordechai* = *Mordecai*,
+    *Hillel*, *Shammai*). Any other takes the scholarly transliteration of this site: ḥ for ח, kh for soft כ,
+    sh for שׁ, ts for צ, y for consonantal י, no doubled consonants for the German spelling, final ה as -ah
+    (*Chanin* = *Ḥanin*, *Oschaja* = *Oshaya*, *Schemarja* = *Shemaryah*, *Jochai* = *Yoḥai*, *Chalfi* = *Ḥalfi*).
+  - Greek and Latin names: the usual English form (*Antigonus*, *Hyrcanus*, *Alphaeus*, *Ptolemy*).
+  - Vernacular names (German, Yiddish, Romance, Arabic, Slavic, and Jewish forms made from them: *Süsskind*,
+    *Bonafus*, *Tölzel*, *Sprinza*, *Koppel*, *Dunasch*): exactly as Zunz prints them.
+  - **Never let the English lose a difference that is Zunz's point.** Where he sets two forms against each other
+    ("*Abuja* (st. *Abija*)", "*Chanin* und *Chanina* (st. *Chanan*, *Chananja*)"), each form gets its own
+    English form (*Abuya* for *Abiyah*; *Ḥanin* and *Ḥanina* for *Ḥanan*, *Ḥananyah*). When no standard form
+    keeps the difference, give his form as printed.
+  - Keep his italics with `*...*`. If you are not sure which kind a name is, keep Zunz's form and add a ⚠ note.
+  - Names of authors and places in running prose take their usual English form (Josephus, Jerusalem, Judah
+    Maccabee).
 - **Hebrew and Greek words** stay in their own letters in the English, as in the German. After a Hebrew or Greek
   word, where it helps, add a transliteration or gloss in square brackets: `אַהֲבָה [ahavah, "love"]`.
 - **References** (Bible, Mishnah, Talmud, Josephus, manuscripts, responsa): keep Zunz's reference with his
@@ -98,14 +113,28 @@ Translation rules (the owner wants close, literal, academic English):
   `bell.` = `War`, `jerus.` = `Jerusalem Talmud`, `1 Makk.` = `1 Macc.`, `Mischna Sota 9, 9` =
   `Mishnah Sotah 9:9`, `Nehem. 12, 36` = `Neh 12:36`, `Sanhedrin f. 98 a` = `Sanhedrin fol. 98a`).
   Titles of Hebrew books in the usual English transliteration, in italics (`*Seder ha-Dorot*`, `*Yuḥasin*`).
+  **The table of sources** `C:\Users\ezrab\Ezra Brandt\Claude\judaica\zunz-namen\data\abbreviations.json` gives,
+  for each short reference of Zunz (`Würfel`, `Mos. Minz`, `cod. Rossi`, `Juchasin`, `Schudt`), the English short
+  form to use (`en`): use exactly that form, so that all parts agree. If a short reference is not in the table,
+  make an English form by the same pattern and list it in your report.
   Do not add references of your own and do not check or correct Zunz's references; if a reference looks wrong,
   leave it and add a ⚠ note.
+- **List entries** (German paragraphs that start with `- `, `{ ` or `| `): the English block of an entry is ONE
+  line of the form `FORM || REST`.
+  - `FORM`: the English form of the name at the head of the entry, by the rule for names above, without
+    asterisks; write `=` when the name stays as Zunz prints it.
+  - `REST`: everything of the entry after the head name and its comma, in English: the references in their
+    English short forms, German words translated (`häufig` = frequent, `Daher` = Hence, `Dasselbe` = The same,
+    `gegen 800` = about 800, `9. Jahrh.` = 9th century, `A. 1399` = year 1399). Other names inside it follow the
+    rule for names, in italics. Leave it empty when the entry is the name alone (`= ||`).
+  - Examples: `- *Klar*, M. Minz N. 52.` gives `= || Moses Minz no. 52.`;
+    `- *Chanoch*, Juchasin f. 125 b.` gives `Ḥanokh || *Yuḥasin* fol. 125b.`
+  - Do not repeat the marks `- `, `{ `, `| ` in the English.
 - **Square brackets are the translator's.** Everything that you add (a gloss, a transliteration, a word that
   English needs) goes in `[ ]`. Zunz's own square brackets are written `⟨ ⟩` in the English.
 - **Footnote calls** in the English: `{N}` after the word, N = the footnote's number through the part.
 - **Uncertain:** where you are not sure of a reading or a rendering, put `⚠N` after the word (N counts through
   the part) and explain in `part-NN.notes.json`. Use it sparingly and concretely.
-- The marks `{ ` and `| ` at the start of joined list entries: repeat them at the start of the English blocks.
 - No translator's comments in the text, no summaries, no "draft".
 
 ## Checks before you finish
