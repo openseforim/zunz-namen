@@ -36,10 +36,13 @@ p.title-he.src{font-family:"Noto Serif",Georgia,serif!important;direction:ltr;te
 table.srcs{border-collapse:collapse;width:100%;font-size:.95rem;margin:.4em 0 1.6em}
 table.srcs th,table.srcs td{text-align:left;vertical-align:top;padding:.3em .6em .3em 0;border-bottom:1px solid var(--rule,rgba(128,128,128,.3))}
 table.srcs th{font:600 .72rem/1.4 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--muted,#888)}
-table.srcs td:first-child{white-space:nowrap}
+table.srcs{table-layout:fixed}
+table.srcs th:first-child{width:30%}
+table.srcs th:nth-child(2){width:24%}
+table.srcs td{overflow-wrap:anywhere}
 table.srcs small,.basis{color:var(--muted,#888)}
 p.title-he.src{text-align:left;font-style:italic}
 table.names{max-width:46rem}
-table.names td:first-child{width:38%}
-table.names td:nth-child(2){width:32%;white-space:normal}
+table.names th:first-child{width:38%}
+table.names th:nth-child(2){width:32%}
 .names-nav{font:600 .9rem/2 system-ui,sans-serif;letter-spacing:.03em}

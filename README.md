@@ -46,7 +46,8 @@ abbreviations, index of names.
   (the German column always shows his form). A list of names is a table: the name as printed, its English form,
   the sources. Zunz's short references have fixed English short forms (`data/abbreviations.json`, shown on the
   page "Sources and abbreviations"; the identifications are the editor's and are marked where not certain).
-  Zunz's references were not checked against the sources. Uncertain readings and
+  His references to the Bible, the Mishnah, the Tosefta and the Talmuds were checked (`data/REFCHECK.md`); the
+  others were not. Uncertain readings and
   renderings are marked `⚠n` and explained in `part-NN.notes.json`.
 - **Agents:** `scripts/BRIEF.md` is the brief for one unit.
 - **Site build:** `py -3.13 -I scripts/make_scans.py pNNN ...` and `py -3.13 -I scripts/build_site.py` (uses
