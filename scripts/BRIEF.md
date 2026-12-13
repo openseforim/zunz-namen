@@ -175,3 +175,30 @@ Each agent has one part = a run of whole scan images (see `PARTS` in `scripts/co
 - In the report, also give: a title for the part (a few words, as "Greek and Roman names") and a one-sentence
   subtitle that says what the part contains; and whether you left run-on text out at the start or added run-on
   text at the end.
+
+## Second reading of a part (13-Dec-2026)
+
+A fresh reader checks one finished part: the German page files against the scan, and the English against the German.
+You did not make this part; do not trust it and do not rewrite it. Change only what is wrong.
+
+- Files of your part only: `data/de/pNNN.txt` (see `PARTS` in `scripts/config.py`; "pNNN-K" / "pNNN+K" = that page
+  file up to / from its Kth paragraph break: touch only your half), `data/en/part-NN.en.txt`, `part-NN.fn.en.txt`,
+  `part-NN.notes.json`. No git, no other files, no subagents.
+- **German against the scan** (crops `hebpass\namen\crops\pNNNN_0..2.jpg`, full page `data\pages\pNNN.jpg`): read
+  every line. Look for: a wrong letter or digit in a name or a reference (numbers are the most likely fault: 18 for
+  78, 3 for 8), a dropped line or entry, a wrong brace group, wrong Hebrew or Greek letters, missing italics on a
+  head name. Hebrew vowel points: where the print has points and you can read them with certainty, add them (NFC
+  order); where not, leave the word without points. Do not change the list of corrections' readings (places with a
+  note "Corrected from Zunz's list of corrections").
+- **English against the German**, unit by unit: nothing left out, nothing added; every number of a reference equal
+  to the German; the short forms of sources as in `data/abbreviations.json`; the names by the names rule; the
+  FORM of a list entry right ("=" only when the name really stays as printed; a biblical, Hebrew, Greek or Latin
+  head name needs its English form); the sense of each sentence of the prose (Zunz's long sentences: check the
+  subject of each clause, negations, "nicht nur ... sondern", irony). Style: close and literal; do not polish
+  English that is right.
+- Keep the counts: one English block for each German unit, the same `¦` marks, the same footnote calls. A ⚠ mark
+  that you add needs a note; a note that you solve may be removed with its mark only if you are certain (then
+  renumber nothing: leave the other numbers as they are).
+- Check: `py -3.13 -I scripts/build_site.py --check NN` must end with "check passed".
+- Report: the count of changes in the German and in the English; a table of every change (page or row, old, new,
+  why); what you are not sure of and did not change; a judgement of the part in two sentences.
