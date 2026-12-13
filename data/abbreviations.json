@@ -1672,11 +1672,12 @@
    "Sefer Schemot"
   ],
   "en": "*Sefer Shemot*",
-  "full": "A Hebrew handbook of men's and women's names and their spellings for bills of divorce (gittin), cited by folio and s. v.; Zunz cites Isserlein and Israel Bruna through it. Author and edition not identified with certainty",
+  "full": "Probably R. Simḥah b. Gershon ha-Kohen, Sefer Shemot (men's and women's names, towns and rivers, and how to write them in bills of divorce, with responsa on the subject), Venice 1657, proofread with additions by Moses Zacuto; the book has c. 121 leaves, so Zunz's folios (up to f. 88) fit. Zunz cites Isserlein and Israel Bruna through it. His folios were not compared with a copy",
   "group": "responsa",
   "basis": "probable",
   "count": 37,
-  "first": "p0065"
+  "first": "p0065",
+  "checked": "13-Dec-2026: winners-auctions.com, auction 129, Sefer Shemot Venice 1657 (collation and content)"
  },
  {
   "zunz": "Sefer hajaschar",
@@ -2020,11 +2021,12 @@
  {
   "zunz": "Canzler",
   "en": "Canzler",
-  "full": "Uncertain: a German work on German personal names by an author Canzler, cited by page for Old High German name forms and for a polemic against Jewish names (S. 164, 167); not identified",
+  "full": "Franz Canzler, Die deutschen Vornamen und Zunamen etymologisch abgeleitet und erklärt, Altona: J. F. Hammerich 1836; cited by page (S.) for Old High German name forms and for a polemic about Jewish names (S. 164, 167)",
   "group": "scholars",
-  "basis": "guess",
+  "basis": "certain",
   "count": 14,
-  "first": "p0088"
+  "first": "p0088",
+  "checked": "13-Dec-2026: archive.org bub_gb_P55BAAAAYAAJ (Canzler, Franz, 1836, Altona, Hammerich)"
  },
  {
   "zunz": "Casiri",
@@ -2209,11 +2211,12 @@
  {
   "zunz": "Hamzaref",
   "en": "*Ha-Metsaref*",
-  "full": "Uncertain: a Hebrew publication 'Ha-Metsaref' (Vienna 1820), cited by number and page; not identified",
+  "full": "Ha-Mazref (Ha-Metsaref), responsa collected by R. Moses Kunitz (Kunitzer), part 1, Vienna: Anton Strauss 1820 (128 responsa); cited by number and page",
   "group": "scholars",
-  "basis": "guess",
+  "basis": "certain",
   "count": 1,
-  "first": "p0046"
+  "first": "p0046",
+  "checked": "13-Dec-2026: virtualjudaica.com listing of Ha-Mazref (part 1 Vienna 1820, part 2 Prague 1857)"
  },
  {
   "zunz": "Herbelot",
@@ -2380,11 +2383,12 @@
  {
   "zunz": "Rivantella catal. codd.",
   "en": "Rivautella",
-  "full": "Antonio Rivautella, Francesco Berta and Giuseppe Pasini, Codices manuscripti Bibliothecae Regii Taurinensis Athenaei, Turin 1749 (vol. 1: Hebrew manuscripts). Zunz's 'Rivantella' is a misprint or misreading of Rivautella",
+  "full": "Giuseppe Pasini, Antonio Rivautella and Francesco Berta, Codices manuscripti Bibliothecae Regii Taurinensis Athenaei, Turin: Ex Typographia Regia 1749, 2 vols (vol. 1: Hebrew and Greek manuscripts). Zunz's 'Rivantella' is a misprint or misreading of Rivautella",
   "group": "scholars",
-  "basis": "probable",
+  "basis": "certain",
   "count": 1,
-  "first": "p0085"
+  "first": "p0085",
+  "checked": "13-Dec-2026: pinakes.irht.cnrs.fr catalogue record (Pasini, Rivautella, Berta, Turin 1749)"
  },
  {
   "zunz": "Schem hagedolim",
@@ -2428,11 +2432,12 @@
    "Schmidt a. a. O."
   ],
   "en": "Schmid",
-  "full": "Uncertain: a work 'Das Bürgerrecht der Juden in Deutschland' by an author Schmid (also spelled 'Schmidt a. a. O.'); not identified",
+  "full": "Probably Karl Ernst Schmid (1774-1852, jurist at Jena), Über das Bürgerrecht der Juden, Jena 1816 (also issued as vol. 2 of his Der Deutsche Bund); Zunz's form of the title ('das Bürgerrecht der Juden in Deutschland') and his pages (S. 50, 70) were not compared with the book",
   "group": "scholars",
-  "basis": "guess",
+  "basis": "probable",
   "count": 3,
-  "first": "p0076"
+  "first": "p0076",
+  "checked": "13-Dec-2026: de.wikipedia.org/wiki/Karl_Ernst_Schmid (works list)"
  },
  {
   "zunz": "Schottel",
@@ -2464,11 +2469,12 @@
  {
   "zunz": "Selig Geschichte",
   "en": "Selig",
-  "full": "Uncertain: probably Gottfried Selig (1722-1795, a convert who wrote on Jewish life), a work with 'Geschichte' in its title, part 1; not identified",
+  "full": "Probably Gottfried Selig (1722-1795, convert, lector at Leipzig), Geschichte des Lebens und der Bekehrung Gottfried Seligs, seiner drey Schwestern und einiger nahen Anverwandten, welche sämmtlich das Judenthum verlassen ..., Leipzig 1775-1777, 2 parts; 'Th. 1' = part 1 (1775). Page 26 not compared",
   "group": "scholars",
-  "basis": "guess",
+  "basis": "probable",
   "count": 1,
-  "first": "p0090"
+  "first": "p0090",
+  "checked": "13-Dec-2026: archive.org 10066911bsb (title, Leipzig 1775, part 1)"
  },
  {
   "zunz": "Senkenberg",
@@ -2491,11 +2497,12 @@
  {
   "zunz": "Spieker die Juden in Deutschland",
   "en": "Spieker",
-  "full": "Uncertain: a work 'Die Juden in Deutschland' by an author Spieker (perhaps Christian Wilhelm Spieker, 1780-1858); not identified",
+  "full": "Probably Christian Wilhelm Spieker (1780-1858), Ueber die ehemahlige und jetztige Lage der Juden in Deutschland. Eine historisch-publicistische Untersuchung, J. C. Hendel, 1809; page 133 not compared",
   "group": "scholars",
-  "basis": "guess",
+  "basis": "probable",
   "count": 2,
-  "first": "p0074"
+  "first": "p0074",
+  "checked": "13-Dec-2026: onlinebooks.library.upenn.edu, author page Spieker, Christian Wilhelm"
  },
  {
   "zunz": "Sulamith",
@@ -2536,11 +2543,12 @@
  {
   "zunz": "Ulysses Leben 1681",
   "en": "*Ulysses Leben*",
-  "full": "Not identified (a book 'Ulysses Leben', 1681, in quarto)",
+  "full": "Melchior Küsel (1626-c. 1683, Augsburg engraver), Des Fürtrefflichen Griechischen Helden und Ithacensischen Fürsten Ulysses Leben, Thaten und Zufälle ..., [Augsburg] 1681 (VD17 23:652489N); Zunz cites it for the name Kusel, i.e. the engraver's own surname Küsel",
   "group": "scholars",
-  "basis": "guess",
+  "basis": "certain",
   "count": 1,
-  "first": "p0127"
+  "first": "p0127",
+  "checked": "13-Dec-2026: digi.ub.uni-heidelberg.de/diglit/kuesel1681"
  },
  {
   "zunz": "Uri catal. codd. hebr.",
@@ -2639,11 +2647,12 @@
  {
   "zunz": "Zimmermann",
   "en": "Zimmermann",
-  "full": "Uncertain: Zunz gives 'Zimmermann die Juden in Schlesien'; perhaps the section on the Jews in Friedrich Albert Zimmermann, Beyträge zur Beschreibung von Schlesien (Brieg 1783-1796)",
+  "full": "Probably Zimmermann (royal controller and assessor of the Jewish community of Breslau), Geschichte und Verfassung der Juden im Herzogthum Schlesien, Breslau 1791; Zunz's short title 'die Juden in Schlesien' fits. Page 16 not compared",
   "group": "scholars",
-  "basis": "guess",
+  "basis": "probable",
   "count": 2,
-  "first": "p0065"
+  "first": "p0065",
+  "checked": "13-Dec-2026: Jewish Encyclopedia 1906, art. 'Silesia'"
  },
  {
   "zunz": "Zunz a. a. O.",
