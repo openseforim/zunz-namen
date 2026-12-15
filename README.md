@@ -1,5 +1,7 @@
 # Leopold Zunz, *Namen der Juden* (Leipzig 1837)
 
+The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
+
 German text with an English translation of Zunz's history of Jewish personal names, from the Bible to 1837. Zunz
 wrote it against a Prussian order of 1836 on the first names of Jews.
 
