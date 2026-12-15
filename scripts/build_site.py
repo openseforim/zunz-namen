@@ -27,7 +27,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import config as C  # noqa: E402
-import cite  # noqa: E402  (citations -> Sefaria links, as in the Weiss reader)
+from oskit import cite  # noqa: E402  (citations -> Sefaria links: openseforim/kit, module oskit.cite)
 DOCS = ROOT / "docs"
 e = html.escape
 TOK = re.compile(r"\{page:(p\d{3})\}")
@@ -41,8 +41,7 @@ PARTS = {k: v for k, v in C.PARTS.items() if "--check" in sys.argv or (
     (ROOT / "data" / "en" / f"part-{k:02d}.en.txt").exists() and not v[0].startswith("Part "))}
 PRINTED = {}  # page file -> printed page number (from the first line '@ N')
 
-sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
-import oslib  # noqa: E402  (the shared build library: openseforim-site/tools/oslib.py)
+from oskit import oslib  # noqa: E402  # the shared build kit (openseforim/kit, module oskit.oslib)
 HEAD = oslib.HEAD_OWN_CSS
 read_blocks, split_spec, italics = oslib.read_blocks, oslib.split_spec, oslib.italics
 
