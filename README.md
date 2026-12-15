@@ -1,11 +1,15 @@
 # Leopold Zunz, *Namen der Juden* (Leipzig 1837)
 
-The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
-
 German text with an English translation of Zunz's history of Jewish personal names, from the Bible to 1837. Zunz
 wrote it against a Prussian order of 1836 on the first names of Jews.
 
-Reader: <https://openseforim.org/zunz-namen/>
+<!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
+**[Read it at openseforim.org/zunz-namen](https://openseforim.org/zunz-namen/)**
+
+- **Status:** Complete · 13 parts (the whole book, pp. 1–125)
+- **Cite:** Leopold Zunz, *Namen der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/zunz-namen/>.
+- **Found a mistake?** [Open an issue](https://github.com/openseforim/zunz-namen/issues) on this repository.
+<!-- end of top block -->
 
 ## Status
 
@@ -58,3 +62,7 @@ abbreviations, index of names.
 ## Licence
 
 Texts and translation: [CC BY-SA 4.0](LICENSE).
+
+## For developers
+
+The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
