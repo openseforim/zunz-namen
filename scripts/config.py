@@ -122,5 +122,5 @@ WORK = {"schema": 1, "slug": SLUG, "order": 40, "kind": "translation",
         "method": "German at the left and English at the right in aligned rows, the lists of names as tables; German from OCR, with the Hebrew and Greek words and the "
                   "layout read from the scan.",
         "cite": "Leopold Zunz, *Namen der Juden*, German text with English translation, ed. Ezra Brand. Open Seforim",
-        "url": f"https://openseforim.org/{SLUG}/", "repo": f"https://github.com/openseforim/{SLUG}",
+        "url": f"https://openseforim.org/{SLUG}/", "repo": f"https://github.com/openseforim/{SLUG}", "doi": "10.5281/zenodo.25419357",
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
