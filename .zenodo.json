@@ -2,7 +2,7 @@
   "title": "Leopold Zunz, Namen der Juden: reading edition with English translation",
   "upload_type": "publication",
   "publication_type": "book",
-  "description": "<p>A history of Jewish personal names from the Bible to 1837, written against a Prussian order on first names, with an English translation.</p><p>German at the left and English at the right in aligned rows, the lists of names as tables; German from OCR, with the Hebrew and Greek words and the layout read from the scan.</p><p>Read online: <a href=\"https://openseforim.org/zunz-namen/\">https://openseforim.org/zunz-namen/</a></p>",
+  "description": "<p>A history of Jewish personal names from the Bible to 1837, written against a Prussian order on first names, with an English translation.</p><p>German at the left and English at the right in aligned rows, the lists of names as tables; German from OCR, with the Hebrew and Greek words and the layout read from the scan.</p><p>Language: German text with an English translation (ISO 639-3: deu, eng).</p><p>Read online: <a href=\"https://openseforim.org/zunz-namen/\">https://openseforim.org/zunz-namen/</a></p>",
   "creators": [
     {
       "name": "Brand, Ezra"
@@ -15,7 +15,13 @@
     "Hebrew",
     "digital humanities",
     "translation",
-    "digital edition"
+    "digital edition",
+    "Leopold Zunz",
+    "Jewish personal names",
+    "onomastics",
+    "Wissenschaft des Judentums",
+    "Prussia",
+    "German"
   ],
   "language": "eng",
   "related_identifiers": [

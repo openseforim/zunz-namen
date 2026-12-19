@@ -9,10 +9,19 @@ abstract: "A history of Jewish personal names from the Bible to 1837, written ag
 license: CC-BY-SA-4.0
 url: "https://openseforim.org/zunz-namen/"
 repository-code: "https://github.com/openseforim/zunz-namen"
+languages:
+  - eng
+  - deu
 keywords:
   - "Judaica"
   - "Hebrew"
   - "digital humanities"
   - "translation"
   - "digital edition"
+  - "Leopold Zunz"
+  - "Jewish personal names"
+  - "onomastics"
+  - "Wissenschaft des Judentums"
+  - "Prussia"
+  - "German"
 doi: "10.5281/zenodo.25419357"
